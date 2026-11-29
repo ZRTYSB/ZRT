@@ -19,12 +19,38 @@ const STORAGE_KEY = "zehra-letters-v1";
 const MEETING_AT = new Date("2026-11-28T17:00:00+03:00");
 const DEFAULT_MUSIC = { videoId: "T1bDNsX6_lA", endSec: 64 };
 const START_LETTER_ID = "2026-08-25"; // Geç Mektup — varsayılan başlangıç
-const NEW_BADGE_LETTER_ID = "2026-11-22"; // yalnızca bu mektupta "Yeni" rozeti
+const NEW_BADGE_LETTER_ID = "2026-11-29"; // yalnızca bu mektupta "Yeni" rozeti
 const LETTER_REVEAL_MS = 1250;
 const PETAL_CLEANUP_MS = 11000;
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 const SEED_LETTERS = [
+  {
+    id: "2026-11-29",
+    title: "Tanışma",
+    date: "29 Kasım 2026",
+    dateTime: "2026-11-29",
+    music: {
+      url: "https://www.youtube.com/watch?v=Y_68P2mtfM4",
+      videoId: "Y_68P2mtfM4",
+      endSec: 205, // 3:25
+    },
+    greeting: "Benim güzel Zehram,",
+    body: [
+      "Geçen hafta sana yazdığım mektuplarda ailenle tanışacağım günü ne kadar heyecanla beklediğimi anlatmıştım. Nasıl karşılanacağımı, neler konuşacağımızı, heyecanımı ne kadar belli edeceğimi düşünüp duruyordum. Şimdi ise o günü geride bırakmış olmanın verdiği güzel bir mutlulukla sana bu satırları yazıyorum.",
+      "Birtanem, ailenin beni böylesine sıcak ve samimi karşılaması beni gerçekten çok mutlu etti. Tanışmamızın güzel geçmesini çok istiyordum ama insan yaşamadan bazı şeylerin nasıl olacağını kestiremiyor. Onların bana karşı olan güzel yaklaşımları, samimiyetleri ve beni rahat hissettirmeleri benim için çok kıymetliydi. Bir de senin büyüdüğün aileyi yakından tanımış olmak, seni tanıma yolculuğumun ayrı bir güzelliği oldu.",
+      "Düşünsene hayatım, 7 Haziran'da birbirimizin hayatına girerken bugünleri yaşayacağımızı bilmiyorduk. Birbirimizi tanımaya çalıştığımız o günlerden, ailelerimizin de hayatımıza dahil olmaya başladığı günlere geldik. Zaman zaman birbirimizi üzdük, anlaşamadık, bazen birbirimizi fazlasıyla yorduk ama bir yandan da çok güzel anılar biriktirdik. Şimdi o anılarımızın arasına benim için çok özel bir gün daha ekledik.",
+      "Biliyor musun kelebeğim, dün yaşadıklarımız beni sadece mutlu etmedi, geleceğimize dair içimde çok güzel bir umut da oluşturdu. Elbette yarının bize ne getireceğini bilmiyoruz. Ama ben bugün seninle yürüdüğüm bu yolun sonunda güzel bir yuvamızın olmasını bütün kalbimle istiyorum. Seninle ilgili kurduğum hayallerin birer birer gerçeğe dönüşmesini görmek ne güzel olurdu.",
+      "Rabbim hakkımızda hayırlısını nasip etsin birtanem. Eğer birbirimiz için hayırlıysak yolumuzu güzelleştirsin, karşımıza çıkan zorlukları birlikte aşmayı ve birbirimizin kıymetini bilmeyi nasip etsin. İnşallah yıllar sonra bugünleri hatırlarken yüzümüzde kocaman bir gülümseme olur.",
+      "Belki bir gün sana dönüp, ailenle ilk tanıştığım günü hatırlatırım. O gün yaşadığım heyecanı, öncesinde kafamda kurduğum onlarca senaryoyu ve sonrasında ne kadar mutlu olduğumu anlatırım. Tabii o zamana kadar en damat olduğumu da kanıtlamış olurum herhalde.",
+      "Canımın içi, hayatımda seninle ilgili böyle güzel gelişmeler yaşamak bana tarifsiz bir mutluluk veriyor. Seninle daha yaşayacağımız, heyecanlanacağımız ve birlikte hatırlayacağımız nice güzel günümüz olsun istiyorum.",
+    ],
+    closing: [
+      "İnşallah bu yolun sonu, birbirimize kavuşmak için gün saymadığımız, aynı evde gözlerimizi açtığımız güzel bir hayata çıkar.",
+      "İyi ki seni tanımışım, iyi ki hayatıma girmişsin benim bir tanecik Zehram.",
+    ],
+    signature: "Seni çok seven, bugünlerde biraz daha mutlu ve geleceğinize dair çokça umutlu olan Yusuf'un.",
+  },
   {
     id: "2026-11-22",
     title: "Son 6 Gün",
