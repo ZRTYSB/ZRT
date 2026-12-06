@@ -19,12 +19,38 @@ const STORAGE_KEY = "zehra-letters-v1";
 const MEETING_AT = new Date("2026-11-28T17:00:00+03:00");
 const DEFAULT_MUSIC = { videoId: "T1bDNsX6_lA", endSec: 64 };
 const START_LETTER_ID = "2026-08-25"; // Geç Mektup — varsayılan başlangıç
-const NEW_BADGE_LETTER_ID = "2026-11-29"; // yalnızca bu mektupta "Yeni" rozeti
+const NEW_BADGE_LETTER_ID = "2026-12-06"; // yalnızca bu mektupta "Yeni" rozeti
 const LETTER_REVEAL_MS = 1250;
 const PETAL_CLEANUP_MS = 11000;
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 const SEED_LETTERS = [
+  {
+    id: "2026-12-06",
+    title: "Birtaneciğim",
+    date: "6 Aralık 2026",
+    dateTime: "2026-12-06",
+    music: {
+      url: "https://www.youtube.com/watch?v=ZeS7Fjk2sKk",
+      videoId: "ZeS7Fjk2sKk",
+      endSec: 239, // 3:59
+    },
+    greeting: "Benim güzel kelebeğim,",
+    body: [
+      "Son zamanlarda seninle ilgili içimde çok güzel duygular var. Özellikle ailenle tanıştığım günden bu yana sanki ilişkimizde yeni ve daha güzel bir döneme girdik. Sana olan sevgim zaten çok büyüktü ama şimdi aramızdaki bağın daha da kuvvetlendiğini, birbirimize daha çok yakınlaştığımızı hissediyorum. Bu his beni öyle mutlu ediyor ki sana da anlatmak istedim.",
+      "Biliyor musun birtanem, seni tanıdığım ilk zamanlarda bir gün birbirimizi bu kadar çok seveceğimizi tahmin edebilir miydim bilmiyorum. Ama bugün geldiğimiz noktada senin hayatımdaki yerini düşündüğümde Rabbime şükürler ediyorum. Bir insanın başka bir insanın hayatında bu kadar güzel bir yer edinebilmesi ne kadar kıymetliymiş. Sen bana bunu yaşatıyorsun.",
+      "Son günlerde en çok hoşuma giden şeylerden biri de sana olan sevgimin karşılığını daha güzel hissediyor olmam. Birbirimize olan sevgimizi daha içten yaşayabilmek, birbirimizin hayatındaki yerini daha iyi anlayabilmek beni çok mutlu ediyor. Sana kendimi yakın hissetmek kadar senin de bana yakın olduğunu hissetmek çok güzelmiş hayatım.",
+      "Bazen düşünüyorum da seninle henüz yaşayacağımız ne kadar çok şey var. Daha birbirimize anlatacağımız yüzlerce hikâyemiz, birlikte güleceğimiz binlerce anımız, heyecanla bekleyeceğimiz nice güzel günümüz var. Şimdiden bunların birçoğunu merak ediyorum. Mesela yıllar sonra nasıl bir çift olacağız? Yine birbirimize bu kadar düşkün olacak mıyız? Yine birbirimizle çocuklar gibi şakalaşacak mıyız? Gerçi benim seni kızdırıp sonrasında gönlünü almaya çalışacağım konusunda pek şüphem yok.",
+      "Canımın içi, ben seninle ilgili güzel şeyler düşündüğümde artık yalnızca hayal kurmuş gibi hissetmiyorum. Sanki yavaş yavaş o hayallerin içinde yaşamaya başlıyoruz. Her geçen gün birbirimizi biraz daha tanıyor, birbirimizin hayatında biraz daha yer ediniyoruz. Acele etmeden, her güzel anımızın kıymetini bilerek ilerlemek istiyorum. Çünkü bir gün geriye dönüp baktığımızda yalnızca vardığımız yerin değil, oraya giderken yaşadıklarımızın da güzelliğini hatırlayalım istiyorum.",
+      "Rabbime seni karşıma çıkardığı için şükrediyorum. Dualarımda senin için, benim için ve bizim için güzel şeyler diliyorum. İnşallah birbirimiz için hayırlıyızdır. İnşallah bugün kalbimizde taşıdığımız bu güzel sevgiyi yıllar boyunca koruyabilir, birbirimize her geçen gün daha güzel gelebiliriz. Allah sevgimizi, muhabbetimizi ve birbirimize olan bağlılığımızı daim eylesin.",
+      "Bir de sana küçük bir itirafta bulunayım mı sevdiceğim? Senin tarafından sevilmek çok hoşuma gidiyor. Senin için özel olduğumu hissetmek, hayatında güzel bir yere sahip olduğumu bilmek beni tahmin ettiğinden çok daha fazla mutlu ediyor. Umarım ben de sana hayatın boyunca aynı güzellikte hisler yaşatabilirim.",
+    ],
+    closing: [
+      "İyi ki birbirimizi tanımışız, iyi ki birbirimizi sevmişiz ve iyi ki hikâyemizin daha yazılmamış onca güzel sayfası var.",
+      "Seni çok seviyorum benim bir tanecik Zehram. Hem bugün yaşadığımız güzelliklerle hem de inşallah yarın yaşayacağımız çok daha güzel günlerin umuduyla…",
+    ],
+    signature: "Seni sevmeyi de senin tarafından sevilmeyi de çok seven Yusuf'un.",
+  },
   {
     id: "2026-11-29",
     title: "Tanışma",
