@@ -19,12 +19,31 @@ const STORAGE_KEY = "zehra-letters-v1";
 const MEETING_AT = new Date("2026-11-28T17:00:00+03:00");
 const DEFAULT_MUSIC = { videoId: "T1bDNsX6_lA", endSec: 64 };
 const START_LETTER_ID = "2026-08-25"; // Geç Mektup — varsayılan başlangıç
-const NEW_BADGE_LETTER_ID = "2026-12-06"; // yalnızca bu mektupta "Yeni" rozeti
+const NEW_BADGE_LETTER_ID = "2026-12-13"; // yalnızca bu mektupta "Yeni" rozeti
 const LETTER_REVEAL_MS = 1250;
 const PETAL_CLEANUP_MS = 11000;
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 const SEED_LETTERS = [
+  {
+    id: "2026-12-13",
+    title: "Değer",
+    date: "13 Aralık 2026",
+    dateTime: "2026-12-13",
+    greeting: "Zehra,",
+    body: [
+      "Her hafta olduğu gibi bu hafta da sana bir mektup yazmak istedim. Açıkçası bugün içimden uzun uzun bir şeyler yazmak gelmiyor ama bu haftayı da boş geçirmek istemedim.",
+      "Son zamanlarda bazı şeyleri daha net görebildiğimi düşünüyorum. Benim hayatımdaki önceliğimin sen olduğunu, aldığım kararlarda ve yaptığım planlarda seni ne kadar önemsediğimi biliyorum. Fakat senin hayatında aynı önceliğe sahip olmadığımı artık daha net hissediyorum. Keşke hissettiklerimin yanlış olduğuna inanabilsem. İnan bana, bu konuda yanılmayı ve senin için de benim seni koyduğum yerde olmayı çok isterdim.",
+      "Her konuda aynı düşünmek zorunda olmadığımızı, farklı görüşlere sahip olabileceğimizi düşünüyorum. Bunun birbirimize verdiğimiz değerle ya da gösterdiğimiz ilgiyle ilişkilendirilmemesini isterdim. Umarım zamanla birbirimizi bu konuda daha iyi anlayabiliriz.",
+      "Benim sana verdiğim değer ve hayatımda sana ayırdığım yer değişmiş değil. Sadece bir gün senin hayatında da aynı yerde olduğumu hissedebilmeyi isterim.",
+      "Bu haftalık mektubum da böyle olsun. Her hafta güzel duygularımızı yazıya döktüğümüz gibi bazen içimizdeki buruklukları da yazalım. Sonuçta bunlar da bizim hikâyemizin bir parçası.",
+    ],
+    closing: [
+      "Umarım önümüzdeki günler ikimiz için de daha güzel geçer.",
+      "Allah hakkımızda hayırlısını nasip etsin.",
+    ],
+    signature: "Yusuf",
+  },
   {
     id: "2026-12-06",
     title: "Birtaneciğim",
@@ -788,11 +807,11 @@ function isNewArchiveLetter(item) {
 
 function getMusicConfig() {
   const current = getActiveLetter();
-  const music = current?.music || {};
-  const videoId =
-    extractYouTubeId(music.url) ||
-    extractYouTubeId(music.videoId) ||
-    DEFAULT_MUSIC.videoId;
+  const music = current?.music;
+  if (!music) return null;
+
+  const videoId = extractYouTubeId(music.url) || extractYouTubeId(music.videoId);
+  if (!videoId) return null;
 
   return {
     videoId,
@@ -1042,7 +1061,12 @@ function watchMusicProgress() {
 
   musicWatchTimer = window.setInterval(() => {
     try {
-      const { endSec } = getMusicConfig();
+      const config = getMusicConfig();
+      if (!config) {
+        stopMusic();
+        return;
+      }
+      const { endSec } = config;
       const current = ytPlayer.getCurrentTime?.() ?? 0;
       if (current >= endSec) {
         stopMusic();
@@ -1084,6 +1108,12 @@ function destroyMusicPlayer() {
 }
 
 function playLetterMusic() {
+  const config = getMusicConfig();
+  if (!config) {
+    pauseMusic();
+    return;
+  }
+
   musicWanted = true;
   musicStopped = false;
   musicStarted = false;
@@ -1093,8 +1123,7 @@ function playLetterMusic() {
     return;
   }
 
-  const { videoId, endSec } = getMusicConfig();
-  if (!videoId) return;
+  const { videoId, endSec } = config;
 
   destroyMusicPlayer();
 
