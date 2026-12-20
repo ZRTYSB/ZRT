@@ -19,12 +19,48 @@ const STORAGE_KEY = "zehra-letters-v1";
 const MEETING_AT = new Date("2026-11-28T17:00:00+03:00");
 const DEFAULT_MUSIC = { videoId: "T1bDNsX6_lA", endSec: 64 };
 const START_LETTER_ID = "2026-08-25"; // Geç Mektup — varsayılan başlangıç
-const NEW_BADGE_LETTER_ID = "2026-12-13"; // yalnızca bu mektupta "Yeni" rozeti
+const NEW_BADGE_LETTER_ID = "2026-12-20"; // yalnızca bu mektupta "Yeni" rozeti
 const LETTER_REVEAL_MS = 1250;
 const PETAL_CLEANUP_MS = 11000;
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 const SEED_LETTERS = [
+  {
+    id: "2026-12-20",
+    title: "Yeniden Âşık",
+    date: "20 Aralık 2026",
+    dateTime: "2026-12-20",
+    radiant: true,
+    music: {
+      url: "https://www.youtube.com/watch?v=pueKdhaZMbU",
+      videoId: "pueKdhaZMbU",
+      endSec: 333, // 5:33
+    },
+    greeting: "Benim güzel Zehram,",
+    body: [
+      "Bugün sana seni ne kadar sevdiğimi anlatmak için hangi kelimeleri kullanmam gerektiğini gerçekten bilmiyorum. Bugüne kadar sana o kadar çok mektup yazdım, sevgimi anlatabilmek için o kadar çok cümle kurdum ki artık bazı kelimelerin hissettiklerimin yanında çok küçük kaldığını düşünüyorum. Keşke birkaç dakikalığına kalbimin içinden geçenleri görebilsen de benim sana anlatmakta zorlandığım her şeyi kendin anlayabilsen.",
+      "Seninle geçirdiğimiz bu iki gün bana çok güzel geldi birtanem. Aslında zaten bildiğim bir şeyi, yanında geçirdiğim her dakika yeniden fark ettim. Sen tam da benim hayatımda olmasını istediğim kadınsın. Huyun, konuşman, hareketlerin, zekân, düşünme biçimin, olaylara verdiğin tepkiler, kendine has o küçük davranışların… Seni sen yapan ne varsa hepsini ayrı ayrı seviyorum. Bazen sen karşımda bir şeyler anlatırken anlattığın konudan uzaklaşıp seni izlemeye başlıyorum. İçimden, Allah'ım, ben bu kızı ne kadar çok seviyorum, diyorum.",
+      "Sana âşık olmak benim için bir kere yaşanmış ve geçmişte kalmış bir şey değilmiş. Sen yanımdayken sana defalarca âşık oluyorum. Bazen bir bakışına, bazen söylediğin bir cümleye, bazen de senin farkında bile olmadığın küçücük bir hareketine. Üstelik bunların hiçbirini beni etkilemek için yapmıyorsun. Sadece kendin oluyorsun ve ben en çok da senin bu hâline âşık oluyorum.",
+      "Biliyor musun hayatım, eskiden bir insanın yanında olduğu hâlde onu özlemenin nasıl bir şey olduğunu anlayamazdım. Şimdi sen yanımdayken bile seni özlüyorum. Daha gitmemişken yokluğunu hissediyorum. Seninle geçirdiğim zamanın bitmesini istemiyorum. Bazen keşke saatin kaç olduğunu hiç bilmesek, hiçbir yere yetişmek zorunda olmasak, bugün yarına dönüşmese diyorum. Çünkü seninle geçirdiğim saatler ne kadar fazla olursa olsun, bana hiçbir zaman yeterli gelmiyor.",
+      "Bugün İzmir'e dönecek olman içimi çok buruk hissettiriyor. Elbette bunun bir ayrılık olmadığını biliyorum. Yeniden görüşeceğiz, yeniden birbirimize sarılacağız, yine güzel günler geçireceğiz. Sabretmemiz gerektiğini de biliyorum. Ama insanın aklıyla bildiği şeyleri kalbine anlatması her zaman o kadar kolay olmuyormuş. Benim aklım yeniden kavuşacağımızı biliyor ama kalbim bugün gitmeni hiç istemiyor.",
+      "Bir gün seni uğurlamak yerine seninle birlikte eve dönmenin nasıl bir his olacağını çok merak ediyorum. Birlikte geçirdiğimiz güzel bir günün sonunda vedalaşmak zorunda kalmamayı, yarın seni görebilmek için başka bir şehre gitmem gerekmemesini, sabah uyandığımda sana günaydın mesajı yazmak yerine yüzüne bakarak günaydın diyebilmeyi çok istiyorum. Belki başkaları için hayatın sıradan ayrıntılarıdır bunlar ama benim bugün en çok hayalini kurduğum şeyler.",
+      "Ben seninle sürekli özel günler yaşamak istemiyorum sadece. Seninle sıradan bir salı gününü de yaşamak istiyorum. İşten geldiğimiz yorgun bir akşamı, hiçbir planımızın olmadığı bir pazarı, mutfakta ne yiyeceğimizi düşündüğümüz bir öğleni… Çünkü bu iki günde bir kez daha anladım ki benim mutlu olmak için seninle olağanüstü şeyler yaşamama gerek yok. Sen yanımda olduğunda sıradan bir gün bile benim için yeterince güzel.",
+      "Bir de sana teşekkür etmek istiyorum kelebeğim. Hayatıma girdiğin için değil sadece, hayatımda böyle bir sevgiyi yaşayabilmeme vesile olduğun için. Bir insanı bu kadar sevebileceğimi, onun varlığından bu kadar mutlu olabileceğimi bana gösterdiğin için. Seni tanımadan önce de güzel bir hayatım vardı elbette. Ama şimdi o hayatın güzelliklerini seninle paylaşmak istiyorum. Güzel bir haber aldığımda sana anlatmak, güzel bir yer gördüğümde seni de oraya götürmek, geleceğe dair bir şey düşündüğümde seni de o geleceğin içinde görmek istiyorum.",
+      "Rabbime seni karşıma çıkardığı için ne kadar şükretsem az. İnşallah birbirimiz için hayırlıyızdır. İnşallah bugün sabretmek zorunda kaldığımız mesafeler, bir gün geriye dönüp birlikte hatırlayacağımız günlerden ibaret olur. Allah bize birbirimizin kıymetini bilerek, sevgimizi eksiltmeden, sağlıkla ve huzurla uzun bir ömür geçirmeyi nasip etsin.",
+      "Bugün sana veda ederken üzülüyor olmamın, seninle geçirdiğim bu iki güzel günün önüne geçmesini istemiyorum. Çünkü seni uğurlamanın hüznü ne kadar büyükse, seni hayatımda bulundurmanın mutluluğu ondan çok daha büyük.",
+      "Ve sana bugüne kadar belki hiç böyle söylemediğim bir şey söylemek istiyorum:",
+      {
+        text: "Ben seni yalnızca hayatımın geri kalanında yanımda istediğim için sevmiyorum. Hayatımın geri kalanını düşündüğümde, seninle yaşayacağım en sıradan günleri bile merak edecek kadar seviyorum. Seninle yaşlanma fikrini bile özlüyorum. Henüz yaşamadığımız günlerimizi, henüz biriktirmediğimiz anılarımızı, henüz kurmadığımız yuvamızı özlüyorum.",
+        emphasis: true,
+      },
+      "Şimdi sen İzmir'e döneceksin, ben İstanbul'da kalacağım. Yine telefonlarımızın ekranlarından birbirimize bakacağız, yine kavuşacağımız günü bekleyeceğiz. Ama bir gün inşallah son kez birbirimizi uğurlayacağız ve o günün son uğurlamamız olduğunu bilmenin mutluluğunu yaşayacağız.",
+      "İşte ben en çok o günü bekliyorum birtanem.",
+      "Seni ne kadar sevdiğimi anlatabilmek için başladığım bu mektubun sonunda yine kelimelerimin yetersiz kaldığını hissediyorum. Belki de bazı sevgileri anlatabilmek için bir mektup değil, koca bir ömür gerekiyordur.",
+    ],
+    closing: "Allah nasip ederse benim de sana sevgimi anlatabilmek için bir ömrüm olsun, Zehram.",
+    closingEmphasis: true,
+    signature: "Seni daha gitmeden özleyen, yanında olduğu her dakika sana yeniden âşık olan Yusuf'un. ❤️",
+  },
   {
     id: "2026-12-13",
     title: "Değer",
@@ -675,7 +711,7 @@ function spawnPetalRain() {
   petalField.classList.add("is-active");
 
   const mobile = window.matchMedia("(max-width: 640px)").matches;
-  const count = mobile ? 34 : 52;
+  const count = mobile ? 18 : 26;
   const fragment = document.createDocumentFragment();
 
   for (let i = 0; i < count; i += 1) {
@@ -851,13 +887,18 @@ function setLetterContent({
   body = [],
   closing = "Seni çok seviyorum.",
   signature = "Seni çok Seven Yusuf Salih",
+  closingEmphasis = false,
 } = {}) {
   const sheet = document.getElementById("letterContent");
   if (!sheet) return;
 
   const paragraphs = (Array.isArray(body) ? body : [body])
-    .filter(Boolean)
-    .map((text) => `<p>${escapeHtml(text)}</p>`)
+    .map((item) => {
+      const text = typeof item === "string" ? item : item?.text;
+      if (!text) return "";
+      const emphasis = typeof item === "object" && item?.emphasis;
+      return `<p${emphasis ? ' class="letter-emphasis"' : ""}>${escapeHtml(text)}</p>`;
+    })
     .join("");
 
   const closingLines = (Array.isArray(closing) ? closing : [closing])
@@ -869,7 +910,7 @@ function setLetterContent({
     <time class="letter-date" datetime="${escapeHtml(dateTime)}">${escapeHtml(date)}</time>
     <p class="letter-greeting">${escapeHtml(greeting)}</p>
     ${paragraphs}
-    <p class="letter-closing">
+    <p class="letter-closing${closingEmphasis ? " letter-emphasis" : ""}">
       ${closingLines}<br />
       <span class="signature">${escapeHtml(signature)}</span>
     </p>
@@ -880,6 +921,9 @@ function renderActiveLetter() {
   const current = getActiveLetter();
   if (!current) return;
   setLetterContent(current);
+  const radiant = Boolean(current.radiant);
+  document.getElementById("letter")?.classList.toggle("is-radiant", radiant);
+  document.body.classList.toggle("letter-radiant", radiant);
   renderArchiveList();
 }
 
@@ -894,7 +938,7 @@ function renderArchiveList() {
         <li>
           <button
             type="button"
-            class="archive-item${isActive ? " is-active" : ""}${isNew ? " is-new" : ""}"
+            class="archive-item${isActive ? " is-active" : ""}${isNew ? " is-new" : ""}${item.radiant ? " is-radiant" : ""}"
             data-letter-id="${escapeHtml(item.id)}"
             aria-current="${isActive ? "true" : "false"}"
           >
