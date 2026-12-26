@@ -15,8 +15,8 @@ const ambientHearts = document.getElementById("ambientHearts");
 const archiveMenu = document.querySelector(".archive-menu");
 
 const STORAGE_KEY = "zehra-letters-v1";
-// Türkiye saatiyle 28 Kasım 2026, 17:00
-const MEETING_AT = new Date("2026-11-28T17:00:00+03:00");
+// Türkiye saatiyle 29 Ocak 2027, 00:00
+const MEETING_AT = new Date("2027-01-29T00:00:00+03:00");
 const DEFAULT_MUSIC = { videoId: "T1bDNsX6_lA", endSec: 64 };
 const START_LETTER_ID = "2026-08-25"; // Geç Mektup — varsayılan başlangıç
 const NEW_BADGE_LETTER_ID = "2026-12-26"; // yalnızca bu mektupta "Yeni" rozeti

@@ -87,7 +87,7 @@ body.is-landing .stage {
 
 .countdown-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr)) minmax(110px, 1.35fr) repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   align-items: stretch;
   gap: clamp(0.4rem, 2vw, 0.75rem);
 }
@@ -111,7 +111,7 @@ body.is-landing .stage {
 
 .countdown-heartbeat {
   position: relative;
-  display: grid;
+  display: none;
   place-items: center;
   min-height: 100%;
   padding: 0.45rem 0.35rem 1.15rem;
@@ -251,13 +251,12 @@ body.is-landing .stage {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     grid-template-areas:
       "days hours"
-      "heart heart"
       "minutes seconds";
   }
 
   .countdown-unit:nth-child(1) { grid-area: days; }
   .countdown-unit:nth-child(2) { grid-area: hours; }
-  .countdown-heartbeat { grid-area: heart; min-height: 72px; }
+  .countdown-heartbeat { display: none; }
   .countdown-unit:nth-child(4) { grid-area: minutes; }
   .countdown-unit:nth-child(5) { grid-area: seconds; }
 }
