@@ -19,12 +19,45 @@ const STORAGE_KEY = "zehra-letters-v1";
 const MEETING_AT = new Date("2026-11-28T17:00:00+03:00");
 const DEFAULT_MUSIC = { videoId: "T1bDNsX6_lA", endSec: 64 };
 const START_LETTER_ID = "2026-08-25"; // Geç Mektup — varsayılan başlangıç
-const NEW_BADGE_LETTER_ID = "2026-12-20"; // yalnızca bu mektupta "Yeni" rozeti
+const NEW_BADGE_LETTER_ID = "2026-12-26"; // yalnızca bu mektupta "Yeni" rozeti
 const LETTER_REVEAL_MS = 1250;
 const PETAL_CLEANUP_MS = 11000;
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 const SEED_LETTERS = [
+  {
+    id: "2026-12-26",
+    title: "Bir ömür birlikte",
+    date: "26 Aralık 2026",
+    dateTime: "2026-12-26",
+    music: {
+      url: "https://www.youtube.com/watch?v=VmVnwm12qpo",
+      videoId: "VmVnwm12qpo",
+      endSec: 278, // 4:38
+    },
+    greeting: "Benim güzel Zehram,",
+    body: [
+      "Neyleyim seninle başlamayan sabahı, neyleyim sana kavuşmayacağım günü? Neyleyim seninle paylaşamadığım mutluluğu, neyleyim içinde senin olmadığın bir geleceği?",
+      "Birtanem, ben artık hayatımın bundan sonraki kısmını senden ayrı düşünmek istemiyorum. Ömrümün hangi yaşında, dünyanın hangi köşesinde olursam olayım, yanımda sen ol istiyorum. Geçip giden yıllar yüzümüzde izler bıraksın ama ellerimiz birbirinden hiç ayrılmasın istiyorum. Gençliğimin en güzel sevdası olduğun gibi yaşlılığımın da en güzel yoldaşı olmanı istiyorum.",
+      "Benim seninle ilgili hayallerim öyle büyük şeyler de değil aslında. Aynı çatı altında uyanmak, aynı sofrada oturmak, aynı pencerenin önünde yağmuru seyretmek bazen de ıslanmak. Günün bütün yorgunluğunu senin yanında unutmak, bazen hiçbir şey konuşmadan birbirimizin varlığıyla huzur bulmak. Benim zenginliğim de mutluluğum da biraz bunlarda saklı artık.",
+      "Seninle geçecek bir ömrün hayali bile, sensiz geçirdiğim nice günden daha güzel geliyor bana.",
+      "Şimdi bir yılı daha geride bırakmaya, yeni bir yılın ilk ayına girmeye hazırlanıyoruz. Ocak ayının yaklaşması içimde tarif edemediğim bir heyecan uyandırıyor. İnşallah bu ay içerisinde ailelerimiz bir araya gelir, tanışırlar ve biz de hayalini kurduğumuz geleceğe doğru güzel bir adım daha atarız. Bunun gerçekleşeceği günü öyle bir sabırsızlıkla bekliyorum ki anlatamam sana.",
+      "Bazen kendi kendime o günü düşünüyorum. Ailelerimizin aynı sofrada oturduğunu, bizim geleceğimiz hakkında konuştuklarını hayal ediyorum. Belki seninle göz göze geleceğiz, belki birbirimize bakıp hiç konuşmadan gülümseyeceğiz. Aylar boyunca kurduğumuz hayallerin yavaş yavaş gerçeğe dönüşmesine şahit olacağız. Allahım, düşüncesi bile ne kadar güzel…",
+      "Sabretmek gerektiğini biliyorum sevdiceğim. Her şeyin bir vakti, her nasibin bir zamanı var. Ama insan böylesine güzel bir geleceği hayal edince sabırsızlanmadan da edemiyor. Benim sabırsızlığım zamana değil, sana olan hasretimden. Bir an evvel seninle kuracağımız hayatın ilk sabahına uyanmak istememden.",
+      "Neyleyim senden uzak baharı, çiçekler açsa ne olur? Neyleyim sensiz doğan güneşi, dünyam aydınlansa ne olur? Sen yanımda olmadıktan sonra yollar kısalsa ne olur? Benim bütün yollarım sana çıkmadıktan sonra varacağım yerin ne önemi olur?",
+      "Ben Rabbimden yalnızca seni bana nasip etmesini değil, beni de sana güzel bir nasip eylemesini diliyorum. Sana iyi gelen, gönlüne huzur veren, mutluluğunu çoğaltan bir eş olabilmeyi istiyorum. Bir gün dönüp geriye baktığında benimle geçirdiğin yıllar için Rabbine şükretmeni istiyorum. Çünkü ben şimdiden seni tanıdığım güne şükrediyorum.",
+      "Dilerim ocak ayı bizim için güzel başlangıçların, hayırlı haberlerin ve dualarımızın karşılık bulduğu bir ay olur. Dilerim bu yıl, birbirimize kavuşmak için gün saydığımız değil, birlikte bir ömrün temelini attığımız yıl olur.",
+      "Ben senden önce de nice sabahlara uyandım, nice mevsimler geçirdim, nice yılları geride bıraktım. Ama bundan sonraki yıllarımın hiçbirini senden habersiz, senden uzak, senden mahrum geçirmek istemiyorum.",
+      "Ömrümün kaç baharı kaldığını bilmiyorum Zehram. Kaç kış göreceğimi, kaç yaz yaşayacağımı da bilmiyorum. Bildiğim tek şey, Rabbim bana ne kadar ömür nasip etmişse o ömrün içerisinde senin de olmanı bütün kalbimle istediğim.",
+      "Varsın yıllar geçsin, varsın saçlarımız ağarsın, varsın gençliğimiz bir hatıraya dönüşsün. Yeter ki ömrüm geçerken sen yanımda ol.",
+      "Seni bugünümün mutluluğu, yarınlarımın umudu ve ömrümün en güzel duası olarak seviyorum benim güzel kelebeğim.",
+    ],
+    closing: [
+      "Rabbim bizi birbirimize hayırlı, sevgimizi daim, kavuşmamızı yakın eylesin.",
+      "Seni çok seviyorum benim bir tanecik Zehram.",
+    ],
+    signature: "Ömrünün geri kalanını seninle geçirmek isteyen Yusuf'un.",
+  },
   {
     id: "2026-12-20",
     title: "Yeniden Âşık",
@@ -1425,7 +1458,7 @@ function closeLetterNow() {
 }
 
 function goToLetters() {
-  document.body.classList.remove("is-landing", "is-game");
+  document.body.classList.remove("is-landing", "is-game", "is-millionaire");
   if (game) game.hidden = true;
   if (archiveMenu) archiveMenu.hidden = false;
   if (stage) stage.hidden = false;
@@ -1437,7 +1470,7 @@ function goToLetters() {
 function goToLanding() {
   closeLetterNow();
   window.clearTimeout(landingHideTimer);
-  document.body.classList.remove("is-game");
+  document.body.classList.remove("is-game", "is-millionaire");
   document.body.classList.add("is-landing");
   if (game) game.hidden = true;
   if (archiveMenu) archiveMenu.hidden = true;
@@ -1470,6 +1503,9 @@ let gameData = null;
 let gameState = null;
 let letterData = null;
 let letterState = null;
+let millionaireData = null;
+let millionaireState = null;
+let millionaireRevealTimer = null;
 
 function shuffle(list) {
   const copy = [...list];
@@ -1542,16 +1578,25 @@ function setGameCardWide(wide) {
   gameCard?.classList.toggle("is-wide", Boolean(wide));
 }
 
+function setMillionaireTheme(on) {
+  document.body.classList.toggle("is-millionaire", Boolean(on));
+  gameCard?.classList.toggle("is-millionaire", Boolean(on));
+}
+
 function showGameMenu() {
   if (!gameCard) return;
+  window.clearTimeout(millionaireRevealTimer);
   gameState = null;
   letterState = null;
+  millionaireState = null;
+  setMillionaireTheme(false);
   setGameCardWide(false);
   gameCard.innerHTML = `
     <p class="landing-eyebrow">Oyunlar</p>
     <h2 class="game-title">Hangisini oynayalım?</h2>
-    <p class="game-text">Biri A'dan Z'ye, biri mektuplardan.</p>
-    <button class="landing-btn" type="button" data-game-action="menu-letters">A'dan Z'ye</button>
+    <p class="game-text">Yirmi Durak, A'dan Z'ye ve mektup soruları.</p>
+    <button class="landing-btn" type="button" data-game-action="menu-millionaire">Yirmi Durak</button>
+    <button class="landing-btn landing-btn-alt" type="button" data-game-action="menu-letters">A'dan Z'ye</button>
     <button class="landing-btn landing-btn-alt" type="button" data-game-action="menu-quiz">Bizi ne kadar tanıyorsun?</button>
   `;
 }
@@ -2126,7 +2171,529 @@ function renderLetterResult() {
   if (percent >= 60) spawnPetalRain();
 }
 
+// ---------- Yirmi Durak ----------
+
+const MILLIONAIRE_DATA_URL = "durak.json";
+const MILLIONAIRE_BEST_KEY = "zehra-durak-best-v1";
+const MILLIONAIRE_PLAYS_KEY = "zehra-durak-plays-v1";
+const MILLIONAIRE_LETTERS = ["A", "B", "C", "D"];
+
+function formatPrize(value) {
+  const text = String(value ?? "").trim();
+  return text || millionaireData?.emptyPrize || "Henüz yok";
+}
+
+function prizeForCount(count) {
+  if (!millionaireData || count < 1) return formatPrize("");
+  return formatPrize(millionaireData.prizes[count - 1]);
+}
+
+function normalizeMillionaireQuestion(raw, index) {
+  const options = Array.isArray(raw?.options) ? raw.options.map(String) : [];
+  const answer = String(raw?.answer ?? "");
+  if (!raw?.question || options.length !== 4 || !options.includes(answer)) {
+    console.warn(`durak.json: ${index + 1}. soru atlandı.`, raw);
+    return null;
+  }
+  return {
+    question: String(raw.question),
+    options,
+    answer,
+    phone: raw.phone ? String(raw.phone) : "Bu soruda Yusuf da biraz düşünüyor.",
+    wrongNotes: raw.wrongNotes && typeof raw.wrongNotes === "object" ? raw.wrongNotes : {},
+  };
+}
+
+async function loadMillionaireData() {
+  if (millionaireData) return millionaireData;
+
+  const response = await fetch(MILLIONAIRE_DATA_URL, { cache: "no-cache" });
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  const raw = await response.json();
+  const questions = (Array.isArray(raw.questions) ? raw.questions : [])
+    .map(normalizeMillionaireQuestion)
+    .filter(Boolean);
+  if (questions.length < 1) throw new Error("Geçerli soru bulunamadı");
+
+  const prizes = (Array.isArray(raw.prizes) ? raw.prizes : [])
+    .map((item) => String(item || "").trim())
+    .filter(Boolean);
+  while (prizes.length < questions.length) {
+    prizes.push(`${prizes.length + 1}. durak`);
+  }
+
+  millionaireData = {
+    title: raw.title || "Yirmi Durak",
+    subtitle: raw.subtitle || "",
+    description: raw.description || "",
+    emptyPrize: raw.emptyPrize ? String(raw.emptyPrize) : "Henüz yok",
+    questions,
+    prizes: prizes.slice(0, questions.length),
+    safeHavens: (Array.isArray(raw.safeHavens) ? raw.safeHavens : [5, 10, 15])
+      .map((item) => Number(item))
+      .filter((item) => item > 0),
+    results: Array.isArray(raw.results) ? raw.results : [],
+  };
+  return millionaireData;
+}
+
+function getMillionaireBest() {
+  const value = Number(localStorage.getItem(MILLIONAIRE_BEST_KEY));
+  return Number.isFinite(value) && value > 0 ? value : 0;
+}
+
+function saveMillionaireBest(prize) {
+  try {
+    localStorage.setItem(MILLIONAIRE_BEST_KEY, String(prize));
+  } catch (_) {
+    /* private mode / quota */
+  }
+}
+
+function getMillionairePlays() {
+  try {
+    const raw = localStorage.getItem(MILLIONAIRE_PLAYS_KEY);
+    if (raw === null) {
+      localStorage.setItem(MILLIONAIRE_PLAYS_KEY, "1");
+      return 1;
+    }
+    const value = Number(raw);
+    return Number.isFinite(value) && value > 0 ? Math.floor(value) : 0;
+  } catch (_) {
+    return 1;
+  }
+}
+
+function consumeMillionairePlay() {
+  const left = getMillionairePlays();
+  if (left < 1) return false;
+  try {
+    localStorage.setItem(MILLIONAIRE_PLAYS_KEY, String(left - 1));
+  } catch (_) {
+    /* private mode / quota */
+  }
+  return true;
+}
+
+function millionaireSafeCount(completedCount) {
+  if (!millionaireData) return 0;
+  const havens = [...millionaireData.safeHavens].sort((a, b) => a - b);
+  let safe = 0;
+  for (const haven of havens) {
+    if (completedCount >= haven) safe = haven;
+  }
+  return safe;
+}
+
+function millionaireResultCopy(reached) {
+  const list = [...(millionaireData?.results || [])].sort(
+    (a, b) => Number(b.minQuestion) - Number(a.minQuestion)
+  );
+  return list.find((item) => reached >= Number(item.minQuestion || 0)) || {};
+}
+
+async function showMillionaireIntro() {
+  if (!gameCard) return;
+  window.clearTimeout(millionaireRevealTimer);
+  millionaireState = null;
+  setMillionaireTheme(true);
+  setGameCardWide(true);
+  gameCard.innerHTML = '<p class="game-status">Yarışma hazırlanıyor…</p>';
+
+  let data;
+  try {
+    data = await loadMillionaireData();
+  } catch (error) {
+    console.error(error);
+    gameCard.innerHTML = `
+      <div class="mil-intro">
+        <p class="landing-eyebrow">Yirmi Durak</p>
+        <h2 class="game-title">Sorular yüklenemedi</h2>
+        <p class="game-text">
+          <code>durak.json</code> okunamadı. Sayfa doğrudan dosyadan açıldıysa
+          siteyi bir sunucu üzerinden açmayı dene.
+        </p>
+        <button class="landing-btn" type="button" data-game-action="mil-retry">Tekrar dene</button>
+        <button class="landing-btn landing-btn-alt" type="button" data-game-action="menu">Oyunlara dön</button>
+      </div>
+    `;
+    return;
+  }
+
+  const best = getMillionaireBest();
+  const playsLeft = getMillionairePlays();
+  gameCard.innerHTML = `
+    <div class="mil-intro">
+      <div class="mil-logo" aria-hidden="true">?</div>
+      <p class="landing-eyebrow">${escapeHtml(data.subtitle || "Yarışma")}</p>
+      <h2 class="game-title">${escapeHtml(data.title)}</h2>
+      <p class="game-text">${escapeHtml(data.description)}</p>
+      <div class="game-stats">
+        <div class="game-stat">
+          <span class="game-stat-value">${data.questions.length}</span>
+          <span class="game-stat-name">Soru</span>
+        </div>
+        <div class="game-stat">
+          <span class="game-stat-value">${playsLeft}</span>
+          <span class="game-stat-name">Oynama hakkı</span>
+        </div>
+        <div class="game-stat">
+          <span class="game-stat-value mil-best-prize">${best ? escapeHtml(prizeForCount(best)) : "—"}</span>
+          <span class="game-stat-name">En iyi ödül</span>
+        </div>
+      </div>
+      ${
+        playsLeft > 0
+          ? '<button class="landing-btn" type="button" data-game-action="mil-start">Yarışmaya başla</button>'
+          : '<p class="game-text">Bu oyunu bir kez oynama hakkın vardı. Hakkın kullanıldı.</p>'
+      }
+      <button class="landing-btn landing-btn-alt" type="button" data-game-action="menu">Oyunlara dön</button>
+    </div>
+  `;
+}
+
+function startMillionaire() {
+  if (!millionaireData) return;
+  if (!consumeMillionairePlay()) {
+    showMillionaireIntro();
+    return;
+  }
+  window.clearTimeout(millionaireRevealTimer);
+  millionaireState = {
+    questions: millionaireData.questions.map((item) => ({
+      ...item,
+      options: shuffle(item.options),
+    })),
+    index: 0,
+    selected: null,
+    locked: false,
+    revealed: false,
+    hidden: [],
+    audience: null,
+    phone: "",
+    lifelines: { fifty: true, audience: true, phone: true },
+    ladderOpen: false,
+  };
+  renderMillionaire();
+}
+
+function currentMillionaireQuestion() {
+  return millionaireState?.questions[millionaireState.index] || null;
+}
+
+function renderMillionaireLadder() {
+  if (!millionaireData || !millionaireState) return "";
+  const { prizes, safeHavens } = millionaireData;
+  const current = millionaireState.index;
+  return `
+    <aside class="mil-ladder ${millionaireState.ladderOpen ? "is-open" : ""}" aria-label="Ödüller">
+      <p class="mil-ladder-title">Ödüller</p>
+      ${prizes
+        .map((prize, index) => {
+          const number = index + 1;
+          const classes = ["mil-rung"];
+          if (safeHavens.includes(number)) classes.push("is-safe");
+          if (index < current) classes.push("is-done");
+          if (index === current) classes.push("is-current");
+          return `<div class="${classes.join(" ")}"><span>${number}</span><span>${escapeHtml(formatPrize(prize))}</span></div>`;
+        })
+        .reverse()
+        .join("")}
+    </aside>
+  `;
+}
+
+function renderMillionaire() {
+  if (!gameCard || !millionaireState || !millionaireData) return;
+  const current = currentMillionaireQuestion();
+  if (!current) {
+    renderMillionaireResult("won");
+    return;
+  }
+
+  const prize = prizeForCount(millionaireState.index + 1);
+  const earnedCount = millionaireState.index;
+  const earned = earnedCount > 0 ? prizeForCount(earnedCount) : "";
+  const letters = MILLIONAIRE_LETTERS;
+  const locked = millionaireState.locked;
+  const revealed = millionaireState.revealed;
+
+  const optionsHtml = current.options
+    .map((option, optionIndex) => {
+      const gone = millionaireState.hidden.includes(option);
+      const classes = ["mil-option"];
+      if (gone) classes.push("is-gone");
+      if (millionaireState.selected === option) classes.push("is-selected");
+      if (revealed && option === current.answer) classes.push("is-correct");
+      if (revealed && millionaireState.selected === option && option !== current.answer) {
+        classes.push("is-wrong");
+      }
+      return `
+        <button
+          class="${classes.join(" ")}"
+          type="button"
+          data-mil-option="${optionIndex}"
+          ${gone || locked ? "disabled" : ""}
+        >
+          <span class="mil-letter">${letters[optionIndex]}:</span>
+          <span>${escapeHtml(option)}</span>
+        </button>
+      `;
+    })
+    .join("");
+
+  const audienceHtml = millionaireState.audience
+    ? `<div class="mil-audience" aria-label="Seyirci jokeri">
+        ${current.options
+          .map((option, optionIndex) => {
+            const value = millionaireState.hidden.includes(option)
+              ? 0
+              : millionaireState.audience[option] || 0;
+            return `
+              <div class="mil-bar">
+                <div class="mil-bar-track"><span class="mil-bar-fill" style="height:${value}%"></span></div>
+                <span>${letters[optionIndex]} · %${value}</span>
+              </div>
+            `;
+          })
+          .join("")}
+      </div>`
+    : "";
+
+  let status = "Bir şık seç.";
+  if (millionaireState.selected && !locked) status = "Son kararın mı?";
+  if (locked && !revealed) status = "Cevap kontrol ediliyor…";
+  if (revealed && millionaireState.selected === current.answer) status = "Doğru cevap.";
+  if (revealed && millionaireState.selected !== current.answer) {
+    status = `Yanlış. Doğru cevap: ${current.answer}`;
+  }
+
+  const confirmHtml =
+    millionaireState.selected && !locked
+      ? `<div class="mil-confirm">
+          <button class="landing-btn" type="button" data-game-action="mil-lock">Son kararım</button>
+          <button class="landing-btn landing-btn-alt" type="button" data-game-action="mil-change">Şıkkı değiştir</button>
+        </div>`
+      : "";
+
+  const nextHtml = revealed
+    ? `<div class="mil-confirm">
+        <button class="landing-btn" type="button" data-game-action="mil-next">
+          ${
+            millionaireState.selected === current.answer
+              ? millionaireState.index >= millionaireState.questions.length - 1
+                ? "Son ödülü gör"
+                : "Sonraki soru"
+              : "Sonucu gör"
+          }
+        </button>
+      </div>`
+    : "";
+
+  gameCard.innerHTML = `
+    <div class="mil-layout">
+      <div>
+        <div class="mil-top">
+          <div class="mil-prize-now">
+            Soru ${millionaireState.index + 1} / ${millionaireState.questions.length}
+            <strong>${escapeHtml(prize)}</strong>
+            <span>Güvenli ödül: ${escapeHtml(prizeForCount(millionaireSafeCount(millionaireState.index)))}</span>
+          </div>
+          <div class="mil-lifelines">
+            <button class="mil-life" type="button" data-game-action="mil-fifty" ${
+              millionaireState.lifelines.fifty && !locked ? "" : "disabled"
+            }>50:50</button>
+            <button class="mil-life" type="button" data-game-action="mil-audience" ${
+              millionaireState.lifelines.audience && !locked ? "" : "disabled"
+            }>Seyirci</button>
+            <button class="mil-life" type="button" data-game-action="mil-phone" ${
+              millionaireState.lifelines.phone && !locked ? "" : "disabled"
+            }>Telefon</button>
+            <button class="mil-life mil-ladder-toggle" type="button" data-game-action="mil-ladder">Ödüller</button>
+          </div>
+        </div>
+        <div class="mil-question-box">
+          <span class="mil-q-index">Soru ${millionaireState.index + 1}</span>
+          <h2 class="game-question">${escapeHtml(current.question)}</h2>
+        </div>
+        <div class="mil-options">${optionsHtml}</div>
+        ${audienceHtml}
+        ${millionaireState.phone ? `<p class="mil-phone">Yusuf: ${escapeHtml(millionaireState.phone)}</p>` : ""}
+        <p class="mil-status">${escapeHtml(status)}</p>
+        ${confirmHtml}
+        ${nextHtml}
+        ${
+          !locked
+            ? `<div class="mil-walk">
+                <button class="landing-btn landing-btn-alt" type="button" data-game-action="mil-walk">
+                  Çekil${earned ? ` · ${escapeHtml(earned)}` : ""}
+                </button>
+              </div>`
+            : ""
+        }
+      </div>
+      ${renderMillionaireLadder()}
+    </div>
+  `;
+}
+
+function selectMillionaireOption(optionIndex) {
+  if (!millionaireState || millionaireState.locked) return;
+  const current = currentMillionaireQuestion();
+  const option = current?.options[optionIndex];
+  if (!option || millionaireState.hidden.includes(option)) return;
+  millionaireState.selected = option;
+  renderMillionaire();
+}
+
+function lockMillionaireAnswer() {
+  if (!millionaireState || !millionaireState.selected || millionaireState.locked) return;
+  millionaireState.locked = true;
+  renderMillionaire();
+  const wait = prefersReducedMotion ? 180 : 1100;
+  millionaireRevealTimer = window.setTimeout(() => {
+    if (!millionaireState) return;
+    millionaireState.revealed = true;
+    renderMillionaire();
+  }, wait);
+}
+
+function nextMillionaireStep() {
+  if (!millionaireState || !millionaireData || !millionaireState.revealed) return;
+  const current = currentMillionaireQuestion();
+  const correct = millionaireState.selected === current.answer;
+  if (!correct) {
+    renderMillionaireResult("lost");
+    return;
+  }
+  if (millionaireState.index >= millionaireState.questions.length - 1) {
+    renderMillionaireResult("won");
+    return;
+  }
+  millionaireState.index += 1;
+  millionaireState.selected = null;
+  millionaireState.locked = false;
+  millionaireState.revealed = false;
+  millionaireState.hidden = [];
+  millionaireState.audience = null;
+  millionaireState.phone = "";
+  renderMillionaire();
+}
+
+function useMillionaireFifty() {
+  if (!millionaireState || millionaireState.locked || !millionaireState.lifelines.fifty) return;
+  const current = currentMillionaireQuestion();
+  const wrong = current.options.filter(
+    (option) => option !== current.answer && !millionaireState.hidden.includes(option)
+  );
+  millionaireState.hidden = shuffle(wrong).slice(0, 2);
+  if (millionaireState.hidden.includes(millionaireState.selected)) {
+    millionaireState.selected = null;
+  }
+  millionaireState.lifelines.fifty = false;
+  renderMillionaire();
+}
+
+function useMillionaireAudience() {
+  if (!millionaireState || millionaireState.locked || !millionaireState.lifelines.audience) return;
+  const current = currentMillionaireQuestion();
+  const remaining = current.options.filter((option) => !millionaireState.hidden.includes(option));
+  const weights = remaining.map((option) => {
+    if (option === current.answer) return 48 + Math.floor(Math.random() * 28);
+    return 8 + Math.floor(Math.random() * 18);
+  });
+  const total = weights.reduce((sum, item) => sum + item, 0) || 1;
+  const votes = {};
+  let used = 0;
+  remaining.forEach((option, index) => {
+    const value =
+      index === remaining.length - 1 ? Math.max(0, 100 - used) : Math.round((weights[index] / total) * 100);
+    votes[option] = Math.max(0, value);
+    used += votes[option];
+  });
+  millionaireState.audience = votes;
+  millionaireState.lifelines.audience = false;
+  renderMillionaire();
+}
+
+function useMillionairePhone() {
+  if (!millionaireState || millionaireState.locked || !millionaireState.lifelines.phone) return;
+  const current = currentMillionaireQuestion();
+  millionaireState.phone = current.phone;
+  millionaireState.lifelines.phone = false;
+  renderMillionaire();
+}
+
+function walkMillionaire() {
+  if (!millionaireState || millionaireState.locked) return;
+  renderMillionaireResult("walked");
+}
+
+function renderMillionaireResult(kind) {
+  if (!gameCard || !millionaireState || !millionaireData) return;
+  window.clearTimeout(millionaireRevealTimer);
+
+  const completed =
+    kind === "won"
+      ? millionaireState.questions.length
+      : kind === "walked"
+        ? millionaireState.index
+        : millionaireState.index;
+  const prizeCount =
+    kind === "won"
+      ? millionaireState.questions.length
+      : kind === "walked"
+        ? completed
+        : millionaireSafeCount(completed);
+  const prize = prizeForCount(prizeCount);
+  const copy = millionaireResultCopy(kind === "won" ? 20 : completed);
+  const previousBest = getMillionaireBest();
+  const isNewBest = prizeCount > previousBest;
+  if (isNewBest && prizeCount > 0) saveMillionaireBest(prizeCount);
+
+  const title =
+    kind === "won"
+      ? copy.title || "Son durağa geldin"
+      : kind === "walked"
+        ? "Çekildin"
+        : copy.title || "Yarışma bitti";
+  const message =
+    kind === "walked"
+      ? prizeCount > 0
+        ? `Kazandığın ödülle ayrıldın: ${prize}.`
+        : "Bu turda henüz bir ödül kazanılmadı."
+      : kind === "lost"
+        ? prizeCount > 0
+          ? `Yanlış cevap. Güvenli ödülün: ${prize}.`
+          : "Yanlış cevap. Bu turda güvenli ödül yoktu."
+        : copy.message || "";
+
+  setMillionaireTheme(true);
+  setGameCardWide(true);
+  gameCard.innerHTML = `
+    <div class="mil-intro">
+      <div class="mil-logo" aria-hidden="true">${kind === "won" ? "★" : "?"}</div>
+      <p class="landing-eyebrow">Sonuç</p>
+      <p class="game-score mil-result-prize">${escapeHtml(prize)}</p>
+      ${isNewBest && prizeCount > 0 ? '<span class="archive-badge game-best-badge">Yeni rekor</span>' : ""}
+      <h2 class="game-title">${escapeHtml(title)}</h2>
+      <p class="game-text">${escapeHtml(message)}</p>
+      <button class="landing-btn landing-btn-alt" type="button" data-game-action="menu">Oyunlara dön</button>
+      <button class="landing-btn landing-btn-alt" type="button" data-game-action="letters">Mektuplara git</button>
+    </div>
+  `;
+
+  if (kind === "won" || prizeCount >= 10) spawnPetalRain();
+  millionaireState = null;
+}
+
 gameCard?.addEventListener("click", (event) => {
+  const milOption = event.target.closest("[data-mil-option]");
+  if (milOption) {
+    selectMillionaireOption(Number(milOption.dataset.milOption));
+    return;
+  }
+
   const option = event.target.closest("[data-option-index]");
   if (option) {
     answerGameQuestion(Number(option.dataset.optionIndex));
@@ -2146,6 +2713,23 @@ gameCard?.addEventListener("click", (event) => {
   else if (action === "letter-pass") passLetter();
   else if (action === "letter-next") nextLetter();
   else if (action === "letter-shared") claimSharedLetter();
+  else if (action === "menu-millionaire" || action === "mil-retry") showMillionaireIntro();
+  else if (action === "mil-start") startMillionaire();
+  else if (action === "mil-lock") lockMillionaireAnswer();
+  else if (action === "mil-change") {
+    if (millionaireState && !millionaireState.locked) {
+      millionaireState.selected = null;
+      renderMillionaire();
+    }
+  } else if (action === "mil-next") nextMillionaireStep();
+  else if (action === "mil-fifty") useMillionaireFifty();
+  else if (action === "mil-audience") useMillionaireAudience();
+  else if (action === "mil-phone") useMillionairePhone();
+  else if (action === "mil-walk") walkMillionaire();
+  else if (action === "mil-ladder" && millionaireState) {
+    millionaireState.ladderOpen = !millionaireState.ladderOpen;
+    renderMillionaire();
+  }
 });
 
 gameCard?.addEventListener("submit", (event) => {

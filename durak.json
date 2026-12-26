@@ -1,0 +1,248 @@
+{
+  "title": "Yirmi Durak",
+  "subtitle": "Yusuf & Zehra",
+  "description": "20 soru, 4 seçenek, 3 joker. Her doğru cevap sizi bir durak ileri götürür. Yanlış cevap son güvenli durağa döner. İstersen kazandığın ödülle çekilebilirsin.",
+  "emptyPrize": "Henüz yok",
+  "safeHavens": [5, 10, 15],
+  "prizes": [
+    "Bir tebessüm",
+    "Bir günaydın",
+    "Uzun bir konuşma",
+    "Birlikte bir kahve",
+    "Baş başa bir yemek",
+    "Sıkı bir sarılma",
+    "El ele bir yürüyüş",
+    "Sırta fıtı fıtı fıtı",
+    "Sürpriz mesaj",
+    "Yeni bir mektup",
+    "Piknik yapmak",
+    "Küçük bir kudurukluk",
+    "Büyük bir kudurukluk",
+    "Ortak dernek çalışması",
+    "Mitinge katılma",
+    "Rusya tatili",
+    "Edinburg tatili",
+    "Zanzibar tatili",
+    "Birlikte yaşlanmak",
+    "Bir ömür seninle"
+  ],
+  "results": [
+    {
+      "minQuestion": 20,
+      "title": "Son durağa geldin",
+      "message": "Yirmi sorunun hepsini bildin. Asıl ödül yine de bir ömür seninle, Zehram."
+    },
+    {
+      "minQuestion": 15,
+      "title": "Büyük ödüllere çok yaklaştın",
+      "message": "Son güvenli ödülü geçtin. Birkaç soru daha olsa büyük ödül senin olurdu."
+    },
+    {
+      "minQuestion": 10,
+      "title": "Kavuşma durağı",
+      "message": "İkinci güvenli ödülü aldın. Bizi epey iyi tanıyorsun."
+    },
+    {
+      "minQuestion": 5,
+      "title": "Kahve molası senin",
+      "message": "İlk güvenli ödülü aldın. Bizi epey iyi tanıyorsun."
+    },
+    {
+      "minQuestion": 0,
+      "title": "Bir daha deneyelim",
+      "message": "Bu tur kısa sürdü. Yine de denediğin için teşekkürler."
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "question": "Yusuf ile Zehra'nın birbirlerine hitap ederken kullandıkları özel kelimelerden biri hangisidir?",
+      "options": ["Papatyam", "Kelebeğim", "Minik kuşum", "Yıldızım"],
+      "answer": "Kelebeğim",
+      "phone": "Kanatları olan, oldukça zarif bir canlı düşün."
+    },
+    {
+      "id": 2,
+      "question": "Yusuf ile Zehra'nın kavuşmak için yolculuk yaptığı iki şehir hangisidir?",
+      "options": ["İstanbul ve Ankara", "İzmir ve Antalya", "Bursa ve İstanbul", "İstanbul ve İzmir"],
+      "answer": "İstanbul ve İzmir",
+      "phone": "Birinde Yusuf, diğerinde Zehra yaşıyor."
+    },
+    {
+      "id": 3,
+      "question": "Yusuf, Zehra'ya olan duygularını anlatmak için düzenli olarak ne hazırlıyor?",
+      "options": ["Mektuplar", "Resimler", "Şarkı besteleri", "Şiir kitapları"],
+      "answer": "Mektuplar",
+      "phone": "Şu anda oynadığın yarışmanın ortaya çıkmasına da vesile olan şey."
+    },
+    {
+      "id": 4,
+      "question": "Yusuf'un Zehra'ya aldığı ve birlikte anı biriktirmelerini sağlayan hediye hangisidir?",
+      "options": ["Kol saati", "Müzik kutusu", "Instax fotoğraf makinesi", "Dijital çerçeve"],
+      "answer": "Instax fotoğraf makinesi",
+      "phone": "Güzel anları küçük fotoğraflara dönüştüren bir hediye."
+    },
+    {
+      "id": 5,
+      "question": "Yusuf'un Zehra'yla ilgili en büyük gelecek hayallerinden biri hangisidir?",
+      "options": [
+        "Dünyanın bütün ülkelerini gezmek",
+        "Aynı evde uyanıp yüzüne bakarak günaydın demek",
+        "Her hafta farklı bir şehirde buluşmak",
+        "Birlikte bir iş kurmak"
+      ],
+      "answer": "Aynı evde uyanıp yüzüne bakarak günaydın demek",
+      "phone": "Artık günaydın mesajlarına ihtiyaç kalmayacağı bir sabah düşün."
+    },
+    {
+      "id": 6,
+      "question": "Yusuf ile Zehra'nın ilişkisinin başlangıç tarihi hangisidir?",
+      "options": ["25 Temmuz 2026", "15 Haziran 2026", "7 Haziran 2026", "7 Temmuz 2026"],
+      "answer": "7 Haziran 2026",
+      "phone": "Yaz mevsiminin ilk ayının ilk haftasını düşün."
+    },
+    {
+      "id": 7,
+      "question": "Yusuf'un Zehra yanındayken bile hissettiğini söylediği duygu hangisidir?",
+      "options": ["Özlem", "Endişe", "Şaşkınlık", "Mahcubiyet"],
+      "answer": "Özlem",
+      "phone": "Normalde sevdiğin insan yanında olmadığında hissettiğin bir duygu."
+    },
+    {
+      "id": 8,
+      "question": "Yusuf'un Zehra'nın sevdiğini bildiği tatlı hangisidir?",
+      "options": ["Fıstıklı kadayıf", "Sütlaç", "Profiterol", "Soğuk baklava"],
+      "answer": "Soğuk baklava",
+      "phone": "Geleneksel bir tatlının daha serin hâli."
+    },
+    {
+      "id": 9,
+      "question": "Zehra, Yusuf ikinci kez İzmir'e gelmeden önce ona hangi cümleyi söylemişti?",
+      "options": [
+        "Bu sefer seni ben karşılayacağım",
+        "Seni görünce tanımam belki",
+        "Bakalım beni hatırlayacak mısın",
+        "İlk geldiğindeki kadar heyecanlı mısın"
+      ],
+      "answer": "Seni görünce tanımam belki",
+      "phone": "Yusuf'un cevabı, kendisinin Zehra'yı tanıyacağı yönündeydi."
+    },
+    {
+      "id": 10,
+      "question": "Yusuf'un Zehra'ya yazdığı ilk mektubun tarihi hangisidir?",
+      "options": ["7 Haziran 2026", "15 Temmuz 2026", "25 Temmuz 2026", "5 Ağustos 2026"],
+      "answer": "25 Temmuz 2026",
+      "phone": "İlişkinizin başladığı aydan sonraki ayın sonlarına doğru."
+    },
+    {
+      "id": 11,
+      "question": "Yusuf, Zehra'nın ailesiyle tanışmadan önce heyecanını nasıl yönetmeye çalışmıştı?",
+      "options": [
+        "Söyleyeceği cümleleri kafasında prova ederek",
+        "Ailesi hakkında sorular hazırlayarak",
+        "Tanışma anını yazıya dökerek",
+        "Zehra'dan konuşmayı yönetmesini isteyerek"
+      ],
+      "answer": "Söyleyeceği cümleleri kafasında prova ederek",
+      "phone": "Normalde konuşmakta zorlanmayan Yusuf, bu defa önceden hazırlanma ihtiyacı hissetmişti."
+    },
+    {
+      "id": 12,
+      "question": "Yusuf'un boyu kaç santimetredir?",
+      "options": [
+        "170",
+        "172",
+        "180",
+        "182"
+      ],
+      "answer": "182",
+      "phone": "Yusuf'un boyu 182 santimetredir."
+    },
+    {
+      "id": 13,
+      "question": "Yusuf üniversitede hangi bölümü okumuştur?",
+      "options": [
+        "Yazılım Mühendisliği",
+        "Bilgisayar Mühendisliği",
+        "Elektrik Elektronik Mühendisliği",
+        "Yönetim Bilişim Sistemleri"
+      ],
+      "answer": "Bilgisayar Mühendisliği",
+      "phone": "Şu anda yaptığı işle doğrudan bağlantılı bir mühendislik dalı."
+    },
+    {
+      "id": 14,
+      "question": "Yusuf'un kullandığı arabanın modeli hangisidir?",
+      "options": ["Audi Q2", "Audi A3", "Audi Q5", "Audi Q3"],
+      "answer": "Audi Q3",
+      "phone": "Audi'nin SUV ailesinden bir model."
+    },
+    {
+      "id": 15,
+      "question": "Yusuf üniversite eğitimine hangi yıl başlamıştır?",
+      "options": ["2012", "2014", "2013", "2015"],
+      "answer": "2013",
+      "phone": "Yusuf'un doğum yılını ve üniversiteye başlama yaşını düşün."
+    },
+    {
+      "id": 16,
+      "question": "Yusuf, şu an hangi şirkette çalışıyor?",
+      "options": [
+        "Insider",
+        "Related Digital",
+        "Dengage",
+        "Segmentify"
+      ],
+      "answer": "Dengage",
+      "phone": "Yusuf'un kariyerinin önemli bir bölümünü geçirdiği şirket."
+    },
+    {
+      "id": 17,
+      "question": "Yusuf'un en çok oynadığı bilgisayar oyunu nedir'?",
+      "options": [
+        "CS:GO",
+        "Fifa",
+        "Fortnite",
+        "League of Legends"
+      ],
+      "answer": "Fifa",
+      "phone": "Beraber de oynayacaz."
+    },
+    {
+      "id": 18,
+      "question": "Yusuf'un en sevdiği yemek hangisidir?",
+      "options": [
+        "İçli köfte",
+        "Perde pilavı",
+        "Bumbar",
+        "Kebap"
+      ],
+      "answer": "İçli köfte",
+      "phone": "İçli köfte, Yusuf'un en sevdiği yemek."
+    },
+    {
+      "id": 19,
+      "question": "Yusuf'un ailesinde hangi isim yoktur?",
+      "options": [
+        "Ayşe , Abdulkadir , Hayrünnisa",
+        "Üveys , Salih , Kamil",
+        "Cahide , Yusuf , Fahriye",
+        "Uğur , Cavidan , Nisa"
+      ],
+      "answer": "Uğur , Cavidan , Nisa",
+      "phone": " Cavidan Yusuf'un ailesinde yoktur."
+    },
+    {
+      "id": 20,
+      "question": "Yusuf ile Zehra ilk ne zaman yüz yüze buluştu?",
+      "options": [
+        "3 Temmuz 2026",
+        "4 Temmuz 2026",
+        "5 Temmuz 2026",
+        "6 Temmuz 2026"
+      ],
+      "answer": "3 Temmuz 2026",
+      "phone": ""
+    }
+  ]
+}
