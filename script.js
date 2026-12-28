@@ -19,12 +19,45 @@ const STORAGE_KEY = "zehra-letters-v1";
 const MEETING_AT = new Date("2027-01-29T00:00:00+03:00");
 const DEFAULT_MUSIC = { videoId: "T1bDNsX6_lA", endSec: 64 };
 const START_LETTER_ID = "2026-08-25"; // Geç Mektup — varsayılan başlangıç
-const NEW_BADGE_LETTER_ID = "2026-12-26"; // yalnızca bu mektupta "Yeni" rozeti
+const NEW_BADGE_LETTER_ID = "2026-12-28"; // yalnızca bu mektupta "Yeni" rozeti
+const WON_LETTER_ID = "2026-12-28";
 const LETTER_REVEAL_MS = 1250;
 const PETAL_CLEANUP_MS = 11000;
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 const SEED_LETTERS = [
+  {
+    id: "2026-12-28",
+    title: "Kazanılmış mektup",
+    date: "28 Aralık 2026",
+    dateTime: "2026-12-28",
+    unlockOnWin: true,
+    music: {
+      url: "https://www.youtube.com/watch?v=hOamnWqm9r0",
+      videoId: "hOamnWqm9r0",
+      endSec: 223, // 3:43
+    },
+    greeting: "Benim güzel kelebeğim,",
+    body: [
+      "Tebrik ederim birtanem! Senin için hazırladığım oyunun sonuna kadar geldin ve son ödülü de kazandın. Ama sanırım bu oyunun asıl talihlisi benim. Çünkü benim kazandığım şey, senin gibi güzel bir insanın sevgisi.",
+      "Seni tanıdıkça birbirimiz için ne kadar güzel bir nasip olduğumuzu düşünüyorum. Sanki yıllardır farkında bile olmadığım eksiklikler, sen hayatıma girdikten sonra birer birer yerini buldu. Seninle birlikte kendimin daha güzel bir hâlini tanıdım. Varlığınla hayatıma kattığın güzellikleri anlatmaya bazen kelimelerim yetmiyor.",
+      "Bazen seninle ne kadar uyumlu olduğumuzu düşünüyorum. Birbirimize takılmalarımız, birlikte güldüğümüz şeyler, sohbetlerimiz, hayata dair kurduğumuz hayaller… Bütün bunlar bana ne kadar doğru bir insanı sevdiğimi tekrar tekrar hatırlatıyor. Elbette her konuda aynı düşünmüyoruz, bazen birbirimize kızıyoruz, bazen de birbirimizi anlamakta zorlanıyoruz. Ama bütün farklılıklarımıza rağmen seninle ne kadar güzel bir bütün olduğumuza inanıyorum.",
+      "Senin yanında kendim olabilmeyi, içimden geldiği gibi konuşabilmeyi, bazen çocuklar gibi eğlenebilmeyi çok seviyorum. Seninle konuşurken zamanın nasıl geçtiğini anlamıyorum. Birlikte geçirdiğimiz güzel anları sonradan hatırlayıp kendi kendime gülümsüyorum. Bir insanın başka bir insanın hayatına bu kadar güzel dokunabilmesi ne kadar kıymetliymiş birtanem.",
+      "Sen benim gönlümün en güzel köşesi, yüzümdeki en içten tebessümün sebebisin. Öyle içime işlemişsin ki artık kendimden bahsederken bile seni ayrı düşünemiyorum. Benim en sevdiğim hikâye, içinde ikimizin olduğu hikâye.",
+      "Biliyor musun kelebeğim, sana olan sevgimin en güzel taraflarından biri de seni sevmek için özel bir sebebe ihtiyaç duymamam. Bazen hiçbir şey yapmana gerek kalmadan, yalnızca var olduğunu düşünmek bile içimi güzelleştiriyor. Senin mutluluğunla mutlu olmayı, heyecanına ortak olmayı, üzüldüğünde yanında olmayı istiyorum. Hayatın sana getireceği ne varsa seninle paylaşabilmeyi diliyorum.",
+      "Bir gün yıllar sonra bugünlerimizi hatırladığımızda, sana hazırladığım bu oyunları, yazdığım mektupları ve birbirimizi mutlu etmek için yaptığımız bütün o küçük şeyleri gülümseyerek konuşalım istiyorum. İnşallah yıllar geçse de birbirimizi heyecanlandırmaktan, birbirimize sürprizler yapmaktan ve birbirimizi yeniden yeniden sevmekten hiç vazgeçmeyiz.",
+      "Rabbime seni tanıdığım, seni sevdiğim ve senin tarafından sevildiğim için şükrediyorum. İnşallah birbirimize olan bu sevgimiz ömrümüz boyunca eksilmeden, her geçen gün daha da güzelleşerek devam eder. Rabbim beni senin gönlüne layık, seni de benim ömrüme hayırlı eylesin. Birbirimizin yüzünü güldürdüğümüz, birbirimizin kıymetini bildiğimiz nice güzel yıllarımız olsun.",
+      "Bu oyunun sonuna geldin belki ama bizim birlikte yaşayacağımız güzelliklerin daha çok başındayız. Henüz birlikte güleceğimiz nice günümüz, biriktireceğimiz nice hatıramız ve gerçekleşmesini beklediğimiz nice hayalimiz var. Allah nasip ederse hepsini seninle yaşamak istiyorum.",
+      {
+        text: "Oyunun en büyük ödülünü sen kazanmış olabilirsin ama ben seni kazandığım gün zaten bütün ödülleri kazanmıştım.",
+        emphasis: true,
+      },
+      "İyi ki yollarımız kesişmiş, iyi ki gönlüm seni sevmiş, iyi ki hayatımın en güzel yerinde sen varsın.",
+      "Seni çok ama çok seviyorum benim güzel Zehram.",
+    ],
+    closing: "",
+    signature: "Bin farklı hayatım olsa, her birinde yine seni seçecek olan Yusuf'un. ❤️",
+  },
   {
     id: "2026-12-26",
     title: "Bir ömür birlikte",
@@ -835,7 +868,12 @@ function saveLetters() {
   }
 }
 
+function hasWonMillionaire() {
+  return getMillionaireBest() >= 20;
+}
+
 function isLetterAvailable(item) {
+  if (item?.unlockOnWin && !hasWonMillionaire()) return false;
   if (!item?.availableFrom) return true;
   return Date.now() >= Date.parse(item.availableFrom);
 }
@@ -1465,6 +1503,15 @@ function goToLetters() {
   hideLanding();
 
   window.setTimeout(() => envelopeBtn?.focus({ preventScroll: true }), 50);
+}
+
+function openWonLetter() {
+  if (!hasWonMillionaire()) {
+    goToLetters();
+    return;
+  }
+  goToLetters();
+  selectLetter(WON_LETTER_ID);
 }
 
 function goToLanding() {
@@ -2678,6 +2725,11 @@ function renderMillionaireResult(kind) {
       ${isNewBest && prizeCount > 0 ? '<span class="archive-badge game-best-badge">Yeni rekor</span>' : ""}
       <h2 class="game-title">${escapeHtml(title)}</h2>
       <p class="game-text">${escapeHtml(message)}</p>
+      ${
+        kind === "won"
+          ? '<button class="landing-btn" type="button" data-game-action="won-letter">Kazanılmış mektubu aç</button>'
+          : ""
+      }
       <button class="landing-btn landing-btn-alt" type="button" data-game-action="menu">Oyunlara dön</button>
       <button class="landing-btn landing-btn-alt" type="button" data-game-action="letters">Mektuplara git</button>
     </div>
@@ -2706,6 +2758,7 @@ gameCard?.addEventListener("click", (event) => {
   else if (action === "next") nextGameQuestion();
   else if (action === "retry") showGameIntro();
   else if (action === "letters") goToLetters();
+  else if (action === "won-letter") openWonLetter();
   else if (action === "menu") showGameMenu();
   else if (action === "menu-quiz") showGameIntro();
   else if (action === "menu-letters" || action === "letter-retry") showLetterIntro();
