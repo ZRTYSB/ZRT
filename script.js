@@ -31,7 +31,6 @@ const SEED_LETTERS = [
     title: "Kazanılmış mektup",
     date: "28 Aralık 2026",
     dateTime: "2026-12-28",
-    unlockOnWin: true,
     music: {
       url: "https://www.youtube.com/watch?v=hOamnWqm9r0",
       videoId: "hOamnWqm9r0",
@@ -873,7 +872,6 @@ function hasWonMillionaire() {
 }
 
 function isLetterAvailable(item) {
-  if (item?.unlockOnWin && !hasWonMillionaire()) return false;
   if (!item?.availableFrom) return true;
   return Date.now() >= Date.parse(item.availableFrom);
 }
