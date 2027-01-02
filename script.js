@@ -19,13 +19,45 @@ const STORAGE_KEY = "zehra-letters-v1";
 const MEETING_AT = new Date("2027-01-29T00:00:00+03:00");
 const DEFAULT_MUSIC = { videoId: "T1bDNsX6_lA", endSec: 64 };
 const START_LETTER_ID = "2026-08-25"; // Geç Mektup — varsayılan başlangıç
-const NEW_BADGE_LETTER_ID = "2026-12-28"; // yalnızca bu mektupta "Yeni" rozeti
+const NEW_BADGE_LETTER_ID = "2027-01-02"; // yalnızca bu mektupta "Yeni" rozeti
 const WON_LETTER_ID = "2026-12-28";
 const LETTER_REVEAL_MS = 1250;
 const PETAL_CLEANUP_MS = 11000;
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 const SEED_LETTERS = [
+  {
+    id: "2027-01-02",
+    title: "Yeni Yıl",
+    date: "2 Ocak 2027",
+    dateTime: "2027-01-02",
+    music: {
+      url: "https://www.youtube.com/watch?v=BkuGka1NNCc",
+      videoId: "BkuGka1NNCc",
+      endSec: 224, // 3:44
+    },
+    greeting: "Benim güzel Zehram,",
+    body: [
+      "Birlikte yeni bir yıla girmenin mutluluğuyla sana bu yılın ilk mektubunu yazıyorum. Geçtiğimiz yılın bana kattığı en güzel şey hiç şüphesiz sendin. Şimdi ise Rabbimden bu yeni yılın bize birbirimize kavuşmayı, hayallerimizi gerçekleştirmeyi ve birlikte bir yuva kurmayı nasip etmesini diliyorum.",
+      "Geçenlerde sana sevgiyi, aşkı, özlemi, huzuru ve daha nice duyguyu anlatan birkaç cümle yazmıştım. Aslında bütün o cümlelerin ortak bir noktası vardı: Sen. Hayatımdaki bu güzel duyguların her birinde senden bir parça var. Mutluluğumu düşündüğümde yüzün, huzuru düşündüğümde sesin, geleceğimi düşündüğümde ise seninle kuracağımız yuva geliyor aklıma.",
+      "Senin tarafından sevilmek o kadar hoşuma gidiyor ki birtanem. Birbirimize olan sevgimizi hissettiğimiz, birbirimizi özlediğimiz, birlikte geleceğimizin hayalini kurduğumuz her an Rabbime şükrediyorum. Bir insanı çok sevmek güzelmiş ama sevdiğin insan tarafından böylesine sevilmek çok daha güzelmiş.",
+      "Nihayet heyecanla beklediğim ocak ayına girdik. İnşallah bu ay içerisinde ailelerimizin tanışması gerçekleşir ve biz de evliliğe doğru güzel bir adım daha atarız. Bu konuda ne kadar sabırsız olduğumu tahmin edebiliyorsundur. Artık bazı şeylerin sadece hayalini kurmak değil, gerçekleştiğine de şahit olmak istiyorum. Seninle evleneceğimiz günü bütün kalbimle bekliyorum.",
+      "Bazen düşünüyorum da hayatımızın geri kalanında birbirimize anlatacağımız ne kadar çok şey, birlikte yaşayacağımız ne kadar çok güzellik var. Ben bunların hiçbirine geç kalmak istemiyorum. Seninle geçirebileceğim her günün, her saatin benim için ayrı bir kıymeti var. Belki de bu yüzden zamanın biraz daha hızlı geçmesini, kavuşacağımız günün bir an önce gelmesini istiyorum.",
+      "Sabretmenin güzelliğini de biliyorum hayatım ama sabrımın sonunda seninle bir ömür olduğunu düşünmek beni daha da sabırsız yapıyor.",
+      "Ben seninle yalnızca aşkı değil, hayatın kendisini yaşamak istiyorum. Mutluluğu bölüşmek, üzüntüyü hafifletmek, yorulduğumuzda birbirimize güç olmak, sevindiğimizde birbirimizin sevincini paylaşmak istiyorum.",
+      "Sevgimiz birbirimizi gözetmekte, aşkımız birbirimize her defasında yeniden hayran olmakta, huzurumuz birbirimizin yanında, sabrımız ise kavuşacağımız günün umudunda saklı olsun. Yıllar geçtikçe bütün bu duygularımız daha da güzelleşsin.",
+      "Dilerim 2027, birbirimize kavuşmak için gün saydığımız son yıl olur. Dilerim bu yılın bir gününde sana yazacağım mektuba, seni ne kadar özlediğimi anlatarak değil, aynı evde seninle ne kadar mutlu olduğumu anlatarak başlarım.",
+      "Rabbim ocak ayını bizim için hayırlı gelişmelerin başlangıcı eylesin. Ailelerimizin tanışmasını, gönüllerinin birbirine ısınmasını ve evliliğimizin önündeki bütün süreçlerin güzellikle ilerlemesini nasip etsin. Bizi birbirimize hayırlı birer eş, birbirimizin gönlüne huzur, ömrüne bereket eylesin.",
+      "Biliyor musun benim güzel kelebeğim, ben artık gelecekten çok fazla şey istemiyorum. Seninle sağlıklı, huzurlu, sevgi dolu ve Rabbimin razı olduğu bir ömür bana yeter.",
+      "Bir gün bana en güzel duamın ne olduğunu sorarsan, sen derim. En güzel hayalimi sorarsan, seninle yaşlanmak derim. Bütün bir ömürden ne beklediğimi sorarsan da cevabım yine senden başka bir şey olmaz.",
+      "Çünkü benim sevgimin de aşkımın da hasretimin de yarınlara dair en güzel ümidimin de bir adı var: Zehra (Şimdilik).",
+    ],
+    closing: [
+      "Seni çok seviyorum benim canımın içi. Hem de her geçen gün, bir önceki günden daha çok.",
+      "İnşallah bu yıl birbirimize yalnızca sevgimizi değil, bir ömrü de emanet ettiğimiz yıl olur.",
+    ],
+    signature: "Sana kavuşacağı günü sabırsızlıkla bekleyen Yusuf'un.",
+  },
   {
     id: "2026-12-28",
     title: "Kazanılmış mektup",
@@ -1494,7 +1526,7 @@ function closeLetterNow() {
 }
 
 function goToLetters() {
-  document.body.classList.remove("is-landing", "is-game", "is-millionaire");
+  document.body.classList.remove("is-landing", "is-game", "is-millionaire", "is-deal");
   if (game) game.hidden = true;
   if (archiveMenu) archiveMenu.hidden = false;
   if (stage) stage.hidden = false;
@@ -1515,7 +1547,7 @@ function openWonLetter() {
 function goToLanding() {
   closeLetterNow();
   window.clearTimeout(landingHideTimer);
-  document.body.classList.remove("is-game", "is-millionaire");
+  document.body.classList.remove("is-game", "is-millionaire", "is-deal");
   document.body.classList.add("is-landing");
   if (game) game.hidden = true;
   if (archiveMenu) archiveMenu.hidden = true;
@@ -1551,6 +1583,11 @@ let letterState = null;
 let millionaireData = null;
 let millionaireState = null;
 let millionaireRevealTimer = null;
+let dealData = null;
+let dealState = null;
+let dealRevealTimer = null;
+let todData = null;
+let todState = null;
 
 function shuffle(list) {
   const copy = [...list];
@@ -1628,19 +1665,35 @@ function setMillionaireTheme(on) {
   gameCard?.classList.toggle("is-millionaire", Boolean(on));
 }
 
+function setDealTheme(on) {
+  document.body.classList.toggle("is-deal", Boolean(on));
+  gameCard?.classList.toggle("is-deal", Boolean(on));
+}
+
+function setTodTheme(on) {
+  gameCard?.classList.toggle("is-tod", Boolean(on));
+}
+
 function showGameMenu() {
   if (!gameCard) return;
   window.clearTimeout(millionaireRevealTimer);
+  window.clearTimeout(dealRevealTimer);
   gameState = null;
   letterState = null;
   millionaireState = null;
+  dealState = null;
+  todState = null;
   setMillionaireTheme(false);
+  setDealTheme(false);
+  setTodTheme(false);
   setGameCardWide(false);
   gameCard.innerHTML = `
     <p class="landing-eyebrow">Oyunlar</p>
     <h2 class="game-title">Hangisini oynayalım?</h2>
-    <p class="game-text">Yirmi Durak, A'dan Z'ye ve mektup soruları.</p>
+    <p class="game-text">Yirmi Durak, Var mısın Yok musun, Doğruluk mu Cesaret mi, A'dan Z'ye ve mektup soruları.</p>
     <button class="landing-btn" type="button" data-game-action="menu-millionaire">Yirmi Durak</button>
+    <button class="landing-btn" type="button" data-game-action="menu-deal">Var mısın Yok musun</button>
+    <button class="landing-btn" type="button" data-game-action="menu-tod">Doğruluk mu Cesaret mi</button>
     <button class="landing-btn landing-btn-alt" type="button" data-game-action="menu-letters">A'dan Z'ye</button>
     <button class="landing-btn landing-btn-alt" type="button" data-game-action="menu-quiz">Bizi ne kadar tanıyorsun?</button>
   `;
@@ -2737,10 +2790,946 @@ function renderMillionaireResult(kind) {
   millionaireState = null;
 }
 
+// ---------- Var mısın Yok musun ----------
+
+const DEAL_DATA_URL = "kutu.json";
+const DEAL_CONTENT_URL = "kutu-sorular.json";
+const DEAL_BEST_KEY = "zehra-kutu-best-v1";
+
+function normalizeDealPrize(raw, index) {
+  const name = String(raw?.name || raw || "").trim();
+  const value = Number(raw?.value);
+  if (!name) {
+    console.warn(`kutu-sorular.json: ${index + 1}. ödül atlandı.`, raw);
+    return null;
+  }
+  return {
+    name,
+    value: Number.isFinite(value) && value > 0 ? value : index + 1,
+  };
+}
+
+function normalizeDealQuestion(raw, index) {
+  const options = Array.isArray(raw?.options) ? raw.options.map(String) : [];
+  const answer = String(raw?.answer ?? "");
+  if (!raw?.question || options.length < 2 || !options.includes(answer)) {
+    console.warn(`kutu-sorular.json: ${index + 1}. soru atlandı.`, raw);
+    return null;
+  }
+  return {
+    question: String(raw.question),
+    options,
+    answer,
+  };
+}
+
+async function loadDealData() {
+  if (dealData) return dealData;
+
+  const [metaResponse, contentResponse] = await Promise.all([
+    fetch(DEAL_DATA_URL, { cache: "no-cache" }),
+    fetch(DEAL_CONTENT_URL, { cache: "no-cache" }),
+  ]);
+  if (!metaResponse.ok) throw new Error(`HTTP ${metaResponse.status}`);
+  if (!contentResponse.ok) throw new Error(`HTTP ${contentResponse.status}`);
+  const raw = await metaResponse.json();
+  const content = await contentResponse.json();
+  const prizes = (Array.isArray(content.prizes) ? content.prizes : [])
+    .map(normalizeDealPrize)
+    .filter(Boolean);
+  if (prizes.length < 4) throw new Error("Yeterli ödül bulunamadı");
+
+  const questions = (Array.isArray(content.questions) ? content.questions : [])
+    .map(normalizeDealQuestion)
+    .filter(Boolean);
+  if (!questions.length) throw new Error("Geçerli soru bulunamadı");
+
+  dealData = {
+    title: raw.title || "Var mısın Yok musun",
+    subtitle: raw.subtitle || "",
+    description: raw.description || "",
+    prizes,
+    questions,
+    results: raw.results && typeof raw.results === "object" ? raw.results : {},
+  };
+  return dealData;
+}
+
+function getDealBest() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(DEAL_BEST_KEY) || "null");
+    if (!raw || typeof raw !== "object") return null;
+    const value = Number(raw.value);
+    const name = String(raw.name || "").trim();
+    if (!name || !Number.isFinite(value) || value < 1) return null;
+    return { name, value };
+  } catch (_) {
+    return null;
+  }
+}
+
+function saveDealBest(prize) {
+  if (!prize?.name) return false;
+  const best = getDealBest();
+  if (best && best.value >= prize.value) return false;
+  try {
+    localStorage.setItem(DEAL_BEST_KEY, JSON.stringify({ name: prize.name, value: prize.value }));
+  } catch (_) {
+    /* private mode / quota */
+  }
+  return true;
+}
+
+function dealHeldBox() {
+  return dealState?.boxes.find((box) => box.held) || null;
+}
+
+function dealClosedBoxes() {
+  return (dealState?.boxes || []).filter((box) => !box.opened);
+}
+
+function dealPlayableBoxes() {
+  return (dealState?.boxes || []).filter((box) => !box.held && !box.opened);
+}
+
+async function showDealIntro() {
+  if (!gameCard) return;
+  window.clearTimeout(dealRevealTimer);
+  dealState = null;
+  dealData = null;
+  setMillionaireTheme(false);
+  setDealTheme(true);
+  setGameCardWide(false);
+  gameCard.innerHTML = '<p class="game-status">Kutular hazırlanıyor…</p>';
+
+  let data;
+  try {
+    data = await loadDealData();
+  } catch (error) {
+    console.error(error);
+    gameCard.innerHTML = `
+      <div class="deal-intro">
+        <p class="landing-eyebrow">Var mısın Yok musun</p>
+        <h2 class="game-title">Oyun yüklenemedi</h2>
+        <p class="game-text">
+          <code>kutu.json</code> veya <code>kutu-sorular.json</code> okunamadı.
+          Sayfa doğrudan dosyadan açıldıysa siteyi bir sunucu üzerinden açmayı dene.
+        </p>
+        <button class="landing-btn" type="button" data-game-action="deal-retry">Tekrar dene</button>
+        <button class="landing-btn landing-btn-alt" type="button" data-game-action="menu">Oyunlara dön</button>
+      </div>
+    `;
+    return;
+  }
+
+  gameCard.innerHTML = `
+    <div class="deal-intro">
+      <div class="deal-logo" aria-hidden="true">16</div>
+      <p class="landing-eyebrow">${escapeHtml(data.subtitle || "Yarışma")}</p>
+      <h2 class="game-title">${escapeHtml(data.title)}</h2>
+      <p class="game-text">${escapeHtml(data.description)}</p>
+      <div class="game-stats">
+        <div class="game-stat">
+          <span class="game-stat-value">${data.prizes.length}</span>
+          <span class="game-stat-name">Kutu</span>
+        </div>
+        <div class="game-stat">
+          <span class="game-stat-value">${data.questions.length}</span>
+          <span class="game-stat-name">Soru</span>
+        </div>
+      </div>
+      <button class="landing-btn" type="button" data-game-action="deal-start">Kutuları seç</button>
+      <button class="landing-btn landing-btn-alt" type="button" data-game-action="menu">Oyunlara dön</button>
+    </div>
+  `;
+}
+
+function startDealGame() {
+  if (!dealData) {
+    showDealIntro();
+    return;
+  }
+  setDealTheme(true);
+  setGameCardWide(false);
+  window.clearTimeout(dealRevealTimer);
+  const shuffledPrizes = shuffle(dealData.prizes);
+  const shuffledQuestions = shuffle(dealData.questions);
+  dealState = {
+    boxes: shuffledPrizes.map((prize, index) => ({
+      number: index + 1,
+      prize,
+      question: shuffledQuestions[index % shuffledQuestions.length],
+      opened: false,
+      held: false,
+      won: false,
+      lost: false,
+    })),
+    phase: "pick",
+    activeIndex: null,
+    selected: null,
+    answered: false,
+    passed: false,
+    offer: null,
+    boardOpen: false,
+  };
+  renderDealGame();
+}
+
+function currentDealBox() {
+  if (!dealState || dealState.activeIndex === null) return null;
+  return dealState.boxes[dealState.activeIndex] || null;
+}
+
+function dealWonPrizes() {
+  return (dealState?.boxes || []).filter((box) => box.won && !box.held);
+}
+
+function dealAnswerCorrect() {
+  const box = currentDealBox();
+  return Boolean(box && !dealState?.passed && dealState?.selected === box.question?.answer);
+}
+
+function renderDealGame() {
+  if (!gameCard || !dealState || !dealData) return;
+
+  const held = dealHeldBox();
+  const closedCount = dealClosedBoxes().length;
+  const active = currentDealBox();
+  const question = active?.question;
+
+  let heading = "Kendi kutunu seç";
+  let detail = "Seçtiğin kutu oyun boyunca seninle kalır.";
+  if (dealState.phase === "open") {
+    heading = "Bir kutu seç";
+    detail = "Kutuya basınca soru gelecek.";
+  } else if (dealState.phase === "question") {
+    heading = active ? `${active.number}. kutu` : "Soru";
+    detail = "Doğru bilirsen ödül kazanırsın.";
+  } else if (dealState.phase === "feedback") {
+    heading = active ? `${active.number}. kutu` : "Soru";
+    detail = dealAnswerCorrect()
+      ? "Doğru cevap."
+      : dealState.passed
+        ? "Pas geçtin."
+        : "Yanlış cevap.";
+  } else if (dealState.phase === "offer") {
+    heading = "Ödül senin";
+    detail = dealPlayableBoxes().length
+      ? "Ödülü alabilir veya diğer kutulara devam edebilirsin."
+      : "Diğer kutular bitti. Son karar için devam et.";
+  } else if (dealState.phase === "final") {
+    heading = "Son karar";
+    detail = "Kazandığın ödülü alabilir veya kendi kutuna gidebilirsin.";
+  }
+
+  const boxesHtml = dealState.boxes
+    .map((box, index) => {
+      const classes = ["deal-box"];
+      if (box.held) classes.push("is-held");
+      if (box.opened) classes.push("is-open");
+      if (box.lost) classes.push("is-lost");
+      if (dealState.activeIndex === index && (dealState.phase === "question" || dealState.phase === "feedback")) {
+        classes.push("is-revealing");
+      }
+      const canPick = dealState.phase === "pick";
+      const canOpen = dealState.phase === "open" && !box.held && !box.opened;
+      const showPrize = box.opened && (box.held || box.won);
+      return `
+        <button
+          class="${classes.join(" ")}"
+          type="button"
+          data-deal-box="${index}"
+          ${canPick || canOpen ? "" : "disabled"}
+        >
+          <span class="deal-box-number">${box.held && !box.opened ? "★" : box.number}</span>
+          <span class="deal-box-prize">${
+            showPrize
+              ? "Kazandın"
+              : box.lost
+                ? "Kayıp"
+                : box.held
+                  ? "Senin kutun"
+                  : "Kapalı"
+          }</span>
+        </button>
+      `;
+    })
+    .join("");
+
+  let status = "Bir kutu seç.";
+  if (dealState.phase === "open") status = "Soru için kapalı bir kutuya bas.";
+  if (dealState.phase === "question") status = "Bir şık seç.";
+  if (dealState.phase === "feedback" && active) {
+    status = dealAnswerCorrect()
+      ? "Doğru. Ödülünü kazandın."
+      : `${dealState.passed ? "Pas." : "Yanlış."} Kaybettiğin ödül: ${active.prize.name}`;
+  }
+  if (dealState.phase === "offer" || dealState.phase === "final") status = "Karar senin.";
+
+  const questionHtml =
+    (dealState.phase === "question" || dealState.phase === "feedback") && question
+      ? `<div class="deal-question">
+          <p>${active.number}. kutunun sorusu</p>
+          <h3>${escapeHtml(question.question)}</h3>
+          <div class="deal-options">
+            ${question.options
+              .map((option, optionIndex) => {
+                const classes = ["deal-option"];
+                if (dealState.answered && option === question.answer) classes.push("is-correct");
+                if (
+                  dealState.answered &&
+                  !dealState.passed &&
+                  dealState.selected === option &&
+                  option !== question.answer
+                ) {
+                  classes.push("is-wrong");
+                }
+                return `
+                  <button
+                    class="${classes.join(" ")}"
+                    type="button"
+                    data-deal-option="${optionIndex}"
+                    ${dealState.answered ? "disabled" : ""}
+                  >${escapeHtml(option)}</button>
+                `;
+              })
+              .join("")}
+          </div>
+          ${
+            dealState.answered
+              ? `<p class="deal-feedback">${escapeHtml(status)}</p>
+                 ${
+                   dealAnswerCorrect()
+                     ? ""
+                     : `<span class="deal-lost-prize">Kaybettiğin ödül: ${escapeHtml(active.prize.name)}</span>`
+                 }
+                 <div class="deal-actions">
+                   <button class="landing-btn" type="button" data-game-action="deal-continue">
+                     ${dealAnswerCorrect() ? "Ödülü gör" : "Devam et"}
+                   </button>
+                 </div>`
+              : `<div class="deal-pass">
+                   <button class="landing-btn landing-btn-alt" type="button" data-game-action="deal-pass">Pas</button>
+                 </div>`
+          }
+        </div>`
+      : "";
+
+  const canContinue = dealPlayableBoxes().length > 0;
+  const offerHtml =
+    dealState.phase === "offer" && dealState.offer
+      ? `<div class="deal-offer">
+          <p>Soruyu bildin ve bu ödülü kazandın.</p>
+          <strong>${escapeHtml(dealState.offer.name)}</strong>
+          <p>${
+            canContinue
+              ? "İstersen ödülü al, istemezsen diğer kutuları oynamaya devam et."
+              : "Diğer kutular bitti. Son kararı birazdan vereceksin."
+          }</p>
+          <div class="deal-actions">
+            <button class="landing-btn" type="button" data-game-action="deal-yes">Ödülü al</button>
+            <button class="landing-btn landing-btn-alt" type="button" data-game-action="deal-no">
+              ${canContinue ? "Devam et" : "Son karara geç"}
+            </button>
+          </div>
+        </div>`
+      : "";
+
+  const wonPrizes = dealWonPrizes();
+  const finalHtml =
+    dealState.phase === "final"
+      ? `<div class="deal-offer">
+          <p>Diğer kutular bitti. Kazandığın ödüller duruyor.</p>
+          <strong>${held ? `${held.number}. kutu sende` : "Kendi kutun"}</strong>
+          <p>Ya kazandığın bir ödülü al, ya da kendi kutuna git.</p>
+          <div class="deal-final-list">
+            ${wonPrizes
+              .map(
+                (box) => `
+                  <button class="landing-btn" type="button" data-deal-won="${box.number}">
+                    ${escapeHtml(box.prize.name)} ödülünü al
+                  </button>
+                `
+              )
+              .join("")}
+          </div>
+          <div class="deal-actions">
+            <button class="landing-btn landing-btn-alt" type="button" data-game-action="deal-box">Kutumdakine git</button>
+          </div>
+        </div>`
+      : "";
+
+  gameCard.innerHTML = `
+    <div class="deal-layout">
+      <div>
+        <div class="deal-top">
+          <div class="deal-now">
+            ${escapeHtml(heading)}
+            <strong>${held ? `${held.number}. kutu sende` : "Henüz kutu seçilmedi"}</strong>
+            <span>${escapeHtml(detail)} · ${closedCount} kutu kapalı</span>
+          </div>
+        </div>
+        ${
+          held
+            ? `<div class="deal-held"><p>Senin kutun</p><strong>${held.number}</strong></div>`
+            : ""
+        }
+        <div class="deal-grid">${boxesHtml}</div>
+        <p class="deal-status">${escapeHtml(status)}</p>
+        ${questionHtml}
+        ${offerHtml}
+        ${finalHtml}
+      </div>
+    </div>
+  `;
+}
+
+function pickDealBox(index) {
+  if (!dealState) return;
+  const box = dealState.boxes[index];
+  if (!box) return;
+
+  if (dealState.phase === "pick") {
+    dealState.boxes.forEach((item) => {
+      item.held = false;
+    });
+    box.held = true;
+    dealState.phase = "open";
+    renderDealGame();
+    return;
+  }
+
+  if (dealState.phase !== "open" || box.held || box.opened) return;
+  dealState.activeIndex = index;
+  dealState.selected = null;
+  dealState.answered = false;
+  dealState.passed = false;
+  dealState.phase = "question";
+  box.question = {
+    ...box.question,
+    options: shuffle(box.question.options),
+  };
+  renderDealGame();
+}
+
+function answerDealQuestion(optionIndex) {
+  if (!dealState || dealState.phase !== "question" || dealState.answered) return;
+  const box = currentDealBox();
+  const option = box?.question?.options[optionIndex];
+  if (!option) return;
+  dealState.selected = option;
+  dealState.answered = true;
+  dealState.passed = false;
+  dealState.phase = "feedback";
+  renderDealGame();
+}
+
+function passDealQuestion() {
+  if (!dealState || dealState.phase !== "question" || dealState.answered) return;
+  dealState.selected = null;
+  dealState.answered = true;
+  dealState.passed = true;
+  dealState.phase = "feedback";
+  renderDealGame();
+}
+
+function goToDealFinalOrNext() {
+  dealState.activeIndex = null;
+  dealState.selected = null;
+  dealState.answered = false;
+  dealState.passed = false;
+  dealState.offer = null;
+  if (dealPlayableBoxes().length) {
+    dealState.phase = "open";
+    renderDealGame();
+    return;
+  }
+  if (dealWonPrizes().length) {
+    dealState.phase = "final";
+    renderDealGame();
+    return;
+  }
+  finishDealWithBox(dealHeldBox()?.prize || null, "fallback");
+}
+
+function continueDealAfterAnswer() {
+  if (!dealState || dealState.phase !== "feedback") return;
+  const box = currentDealBox();
+  if (!box) return;
+  box.opened = true;
+
+  if (dealAnswerCorrect()) {
+    box.won = true;
+    box.lost = false;
+    dealState.offer = box.prize;
+    dealState.phase = "offer";
+    renderDealGame();
+    return;
+  }
+
+  box.won = false;
+  box.lost = true;
+  goToDealFinalOrNext();
+}
+
+function heldPrizeOrNull() {
+  return dealHeldBox()?.prize || null;
+}
+
+function acceptDealOffer() {
+  if (!dealState || dealState.phase !== "offer" || !dealState.offer) return;
+  const held = dealHeldBox();
+  if (held) held.opened = true;
+  dealState.boxes.forEach((box) => {
+    if (!box.held) box.opened = true;
+  });
+  renderDealResult("deal", dealState.offer, held?.prize || null);
+}
+
+function rejectDealOffer() {
+  if (!dealState || dealState.phase !== "offer") return;
+  goToDealFinalOrNext();
+}
+
+function chooseDealBoxPrize() {
+  if (!dealState || (dealState.phase !== "offer" && dealState.phase !== "final")) return;
+  finishDealWithBox(heldPrizeOrNull());
+}
+
+function takeDealWonPrize(boxNumber) {
+  if (!dealState || dealState.phase !== "final") return;
+  const box = dealState.boxes.find((item) => item.number === boxNumber && item.won && !item.held);
+  if (!box) return;
+  const held = dealHeldBox();
+  if (held) held.opened = true;
+  renderDealResult("finalPrize", box.prize, held?.prize || null);
+}
+
+function finishDealWithBox(prize, forcedKind) {
+  if (!dealState) return;
+  dealState.boxes.forEach((box) => {
+    box.opened = true;
+    if (box.held) box.won = true;
+  });
+  const topValue = Math.max(...dealData.prizes.map((item) => item.value));
+  let kind = forcedKind || "boxLow";
+  if (!forcedKind) {
+    if (prize && prize.value >= topValue) kind = "top";
+    else if (prize && prize.value >= 10) kind = "boxHigh";
+  }
+  renderDealResult(kind, prize, prize);
+}
+
+function renderDealResult(kind, prize, boxPrize) {
+  if (!gameCard || !dealData) return;
+  const copy = dealData.results[kind] || {};
+  const wonPrize = prize || { name: "Henüz yok", value: 0 };
+  const isNewBest = saveDealBest(wonPrize);
+  const title = copy.title || "Oyun bitti";
+  let message = copy.message || "";
+  if ((kind === "deal" || kind === "finalPrize") && boxPrize) {
+    message = `${message} Senin kutunda ${boxPrize.name} vardı.`;
+  }
+
+  gameCard.innerHTML = `
+    <div class="deal-result">
+      <div class="deal-logo" aria-hidden="true">${kind === "top" ? "★" : "16"}</div>
+      <p class="landing-eyebrow">Sonuç</p>
+      <p class="game-score deal-result-prize">${escapeHtml(wonPrize.name)}</p>
+      ${isNewBest ? '<span class="archive-badge game-best-badge">Yeni rekor</span>' : ""}
+      <h2 class="game-title">${escapeHtml(title)}</h2>
+      <p class="game-text">${escapeHtml(message)}</p>
+      <button class="landing-btn" type="button" data-game-action="deal-start">Bir daha oyna</button>
+      <button class="landing-btn landing-btn-alt" type="button" data-game-action="menu">Oyunlara dön</button>
+      <button class="landing-btn landing-btn-alt" type="button" data-game-action="letters">Mektuplara git</button>
+    </div>
+  `;
+
+  if (kind === "top" || wonPrize.value >= 12) spawnPetalRain();
+  dealState = null;
+}
+
+// ---------- Doğruluk mu Cesaret mi ----------
+
+const TOD_DATA_URL = "dogruluk.json";
+const TOD_BEST_KEY = "zehra-tod-best-v1";
+
+function normalizeTodCard(raw, index, kind) {
+  const prompt = String(raw?.prompt || raw || "").trim();
+  if (!prompt) {
+    console.warn(`dogruluk.json: ${index + 1}. ${kind} kartı atlandı.`, raw);
+    return null;
+  }
+  return {
+    prompt,
+    note: String(raw?.note || "").trim(),
+  };
+}
+
+async function loadTodData() {
+  if (todData) return todData;
+
+  const response = await fetch(TOD_DATA_URL, { cache: "no-cache" });
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  const raw = await response.json();
+  const truths = (Array.isArray(raw.truths) ? raw.truths : [])
+    .map((item, index) => normalizeTodCard(item, index, "doğruluk"))
+    .filter(Boolean);
+  const dares = (Array.isArray(raw.dares) ? raw.dares : [])
+    .map((item, index) => normalizeTodCard(item, index, "cesaret"))
+    .filter(Boolean);
+  if (truths.length < 4 || dares.length < 4) throw new Error("Yeterli kart bulunamadı");
+
+  const rounds = Math.max(4, Math.min(12, Number(raw.rounds) || 8));
+  todData = {
+    title: raw.title || "Doğruluk mu Cesaret mi",
+    subtitle: raw.subtitle || "",
+    description: raw.description || "",
+    rounds: Math.min(rounds, truths.length, dares.length),
+    maxPasses: Math.max(0, Number(raw.maxPasses) || 2),
+    truths,
+    dares,
+    results: Array.isArray(raw.results) ? raw.results : [],
+  };
+  return todData;
+}
+
+function getTodBest() {
+  const value = Number(localStorage.getItem(TOD_BEST_KEY));
+  return Number.isFinite(value) && value > 0 ? value : 0;
+}
+
+function saveTodBest(score) {
+  const best = getTodBest();
+  if (score <= best) return false;
+  try {
+    localStorage.setItem(TOD_BEST_KEY, String(score));
+  } catch (_) {
+    /* private mode / quota */
+  }
+  return true;
+}
+
+function todRemaining(kind) {
+  if (!todState || !todData) return [];
+  const used = kind === "truth" ? todState.usedTruths : todState.usedDares;
+  const deck = kind === "truth" ? todData.truths : todData.dares;
+  return deck.filter((_, index) => !used.includes(index));
+}
+
+function drawTodCard(kind) {
+  if (!todState || !todData) return;
+  const used = kind === "truth" ? todState.usedTruths : todState.usedDares;
+  const deck = kind === "truth" ? todData.truths : todData.dares;
+  const available = deck
+    .map((card, index) => ({ card, index }))
+    .filter((item) => !used.includes(item.index));
+  if (!available.length) {
+    renderTodGame();
+    return;
+  }
+  const pick = available[Math.floor(Math.random() * available.length)];
+  used.push(pick.index);
+  todState.kind = kind;
+  todState.card = pick.card;
+  todState.answer = "";
+  todState.phase = kind === "truth" ? "truth" : "dare";
+  renderTodGame();
+}
+
+async function showTodIntro() {
+  if (!gameCard) return;
+  todState = null;
+  todData = null;
+  setMillionaireTheme(false);
+  setDealTheme(false);
+  setTodTheme(true);
+  setGameCardWide(false);
+  gameCard.innerHTML = '<p class="game-status">Kartlar hazırlanıyor…</p>';
+
+  let data;
+  try {
+    data = await loadTodData();
+  } catch (error) {
+    console.error(error);
+    gameCard.innerHTML = `
+      <p class="landing-eyebrow">Doğruluk mu Cesaret mi</p>
+      <h2 class="game-title">Oyun yüklenemedi</h2>
+      <p class="game-text">
+        <code>dogruluk.json</code> okunamadı. Sayfa doğrudan dosyadan açıldıysa
+        siteyi bir sunucu üzerinden açmayı dene.
+      </p>
+      <button class="landing-btn" type="button" data-game-action="tod-retry">Tekrar dene</button>
+      <button class="landing-btn landing-btn-alt" type="button" data-game-action="menu">Oyunlara dön</button>
+    `;
+    return;
+  }
+
+  const best = getTodBest();
+  gameCard.innerHTML = `
+    <div class="tod-logo" aria-hidden="true">?</div>
+    <p class="landing-eyebrow">${escapeHtml(data.subtitle || "Oyun")}</p>
+    <h2 class="game-title">${escapeHtml(data.title)}</h2>
+    <p class="game-text">${escapeHtml(data.description)}</p>
+    <div class="game-stats">
+      <div class="game-stat">
+        <span class="game-stat-value">${data.rounds}</span>
+        <span class="game-stat-name">Tur</span>
+      </div>
+      <div class="game-stat">
+        <span class="game-stat-value">${data.maxPasses}</span>
+        <span class="game-stat-name">Pas</span>
+      </div>
+      <div class="game-stat">
+        <span class="game-stat-value">${best || "—"}</span>
+        <span class="game-stat-name">En iyi skor</span>
+      </div>
+    </div>
+    <button class="landing-btn" type="button" data-game-action="tod-start">Kartları aç</button>
+    <button class="landing-btn landing-btn-alt" type="button" data-game-action="menu">Oyunlara dön</button>
+  `;
+}
+
+function startTodGame() {
+  if (!todData) {
+    showTodIntro();
+    return;
+  }
+  setTodTheme(true);
+  todState = {
+    round: 1,
+    truthsDone: 0,
+    daresDone: 0,
+    passesLeft: todData.maxPasses,
+    usedTruths: [],
+    usedDares: [],
+    phase: "choose",
+    kind: null,
+    card: null,
+    answer: "",
+  };
+  renderTodGame();
+}
+
+function renderTodGame() {
+  if (!gameCard || !todState || !todData) return;
+
+  if (todState.phase === "choose") {
+    const canTruth = todRemaining("truth").length > 0;
+    const canDare = todRemaining("dare").length > 0;
+    gameCard.innerHTML = `
+      <p class="tod-progress">Tur ${todState.round} / ${todData.rounds}</p>
+      <h2 class="game-title">Doğruluk mu, cesaret mi?</h2>
+      <p class="game-text">Bir kart seç. Pas hakkın: ${todState.passesLeft}</p>
+      <div class="tod-choices">
+        <button class="tod-pick is-truth" type="button" data-game-action="tod-truth" ${canTruth ? "" : "disabled"}>
+          <span>Doğruluk</span>
+          <small>İçinden geleni yaz</small>
+        </button>
+        <button class="tod-pick is-dare" type="button" data-game-action="tod-dare" ${canDare ? "" : "disabled"}>
+          <span>Cesaret</span>
+          <small>Küçük bir görev yap</small>
+        </button>
+      </div>
+      <button class="landing-btn landing-btn-alt tod-random" type="button" data-game-action="tod-random">Rastgele kart</button>
+      <button class="landing-btn landing-btn-alt" type="button" data-game-action="menu">Oyunlara dön</button>
+    `;
+    return;
+  }
+
+  const card = todState.card;
+  if (!card) {
+    todState.phase = "choose";
+    renderTodGame();
+    return;
+  }
+
+  if (todState.phase === "truth") {
+    gameCard.innerHTML = `
+      <p class="tod-progress">Tur ${todState.round} / ${todData.rounds}</p>
+      <article class="tod-card is-truth">
+        <p class="tod-kind">Doğruluk</p>
+        <h2 class="game-question">${escapeHtml(card.prompt)}</h2>
+      </article>
+      <form data-tod-form>
+        <textarea
+          class="tod-input"
+          id="todAnswer"
+          name="answer"
+          rows="3"
+          maxlength="280"
+          placeholder="Cevabını yaz"
+          aria-label="Cevabın"
+        ></textarea>
+        <p class="az-error" id="todError" role="alert"></p>
+        <button class="landing-btn" type="submit">Cevabımı yazdım</button>
+      </form>
+      <button class="landing-btn landing-btn-alt" type="button" data-game-action="tod-pass" ${
+        todState.passesLeft > 0 ? "" : "disabled"
+      }>Pas</button>
+    `;
+    document.getElementById("todAnswer")?.focus({ preventScroll: true });
+    return;
+  }
+
+  if (todState.phase === "dare") {
+    gameCard.innerHTML = `
+      <p class="tod-progress">Tur ${todState.round} / ${todData.rounds}</p>
+      <article class="tod-card is-dare">
+        <p class="tod-kind">Cesaret</p>
+        <h2 class="game-question">${escapeHtml(card.prompt)}</h2>
+      </article>
+      <button class="landing-btn" type="button" data-game-action="tod-done">Yaptım</button>
+      <button class="landing-btn landing-btn-alt" type="button" data-game-action="tod-pass" ${
+        todState.passesLeft > 0 ? "" : "disabled"
+      }>Pas</button>
+    `;
+    return;
+  }
+
+  if (todState.phase === "note") {
+    const isTruth = todState.kind === "truth";
+    gameCard.innerHTML = `
+      <p class="tod-progress">Tur ${todState.round} / ${todData.rounds}</p>
+      <article class="tod-card ${isTruth ? "is-truth" : "is-dare"}">
+        <p class="tod-kind">${isTruth ? "Doğruluk" : "Cesaret"}</p>
+        <h2 class="game-question">${escapeHtml(card.prompt)}</h2>
+        ${
+          isTruth && todState.answer
+            ? `<p class="tod-answer">${escapeHtml(todState.answer)}</p>`
+            : ""
+        }
+        ${card.note ? `<p class="game-note">${escapeHtml(card.note)}</p>` : ""}
+      </article>
+      <button class="landing-btn" type="button" data-game-action="tod-next">
+        ${todState.round >= todData.rounds ? "Sonucu gör" : "Sonraki tur"}
+      </button>
+    `;
+  }
+}
+
+function submitTodAnswer() {
+  if (!todState || todState.phase !== "truth") return;
+  const input = document.getElementById("todAnswer");
+  const error = document.getElementById("todError");
+  const answer = String(input?.value || "").trim();
+  if (answer.length < 2) {
+    if (error) error.textContent = "Kısa da olsa bir cevap yaz.";
+    input?.focus({ preventScroll: true });
+    return;
+  }
+  todState.answer = answer;
+  todState.truthsDone += 1;
+  todState.phase = "note";
+  renderTodGame();
+}
+
+function completeTodDare() {
+  if (!todState || todState.phase !== "dare") return;
+  todState.daresDone += 1;
+  todState.phase = "note";
+  renderTodGame();
+}
+
+function passTodCard() {
+  if (!todState || (todState.phase !== "truth" && todState.phase !== "dare")) return;
+  if (todState.passesLeft < 1) return;
+  todState.passesLeft -= 1;
+  todState.card = null;
+  todState.kind = null;
+  todState.answer = "";
+  todState.phase = "choose";
+  renderTodGame();
+}
+
+function nextTodRound() {
+  if (!todState || !todData || todState.phase !== "note") return;
+  if (todState.round >= todData.rounds) {
+    finishTodGame();
+    return;
+  }
+  todState.round += 1;
+  todState.card = null;
+  todState.kind = null;
+  todState.answer = "";
+  todState.phase = "choose";
+  renderTodGame();
+}
+
+function pickTodResult() {
+  const results = todData?.results || [];
+  const dares = todState?.daresDone || 0;
+  const truths = todState?.truthsDone || 0;
+  if (dares >= 6) {
+    return results.find((item) => Number(item.minDares) >= 6) || results[0];
+  }
+  if (truths >= 6) {
+    return results.find((item) => Number(item.minTruths) >= 6) || results[0];
+  }
+  return (
+    results.find((item) => Number(item.minDares) === 0 && item.minTruths == null) || {
+      title: "Oyun bitti",
+      message: "Kartları açtığın için teşekkürler.",
+    }
+  );
+}
+
+function finishTodGame() {
+  if (!gameCard || !todState || !todData) return;
+  const score = todState.truthsDone + todState.daresDone;
+  const isNewBest = saveTodBest(score);
+  const copy = pickTodResult();
+  gameCard.innerHTML = `
+    <div class="tod-logo" aria-hidden="true">${score}</div>
+    <p class="landing-eyebrow">Sonuç</p>
+    <p class="game-score">${score}<small> / ${todData.rounds}</small></p>
+    ${isNewBest ? '<span class="archive-badge game-best-badge">Yeni rekor</span>' : ""}
+    <h2 class="game-title">${escapeHtml(copy.title || "Oyun bitti")}</h2>
+    <p class="game-text">${escapeHtml(copy.message || "")}</p>
+    <div class="game-stats">
+      <div class="game-stat">
+        <span class="game-stat-value">${todState.truthsDone}</span>
+        <span class="game-stat-name">Doğruluk</span>
+      </div>
+      <div class="game-stat">
+        <span class="game-stat-value">${todState.daresDone}</span>
+        <span class="game-stat-name">Cesaret</span>
+      </div>
+      <div class="game-stat">
+        <span class="game-stat-value">${todData.maxPasses - todState.passesLeft}</span>
+        <span class="game-stat-name">Pas</span>
+      </div>
+    </div>
+    <button class="landing-btn" type="button" data-game-action="tod-start">Bir daha oyna</button>
+    <button class="landing-btn landing-btn-alt" type="button" data-game-action="menu">Oyunlara dön</button>
+    <button class="landing-btn landing-btn-alt" type="button" data-game-action="letters">Mektuplara git</button>
+  `;
+  if (score >= todData.rounds) spawnPetalRain();
+  todState = null;
+}
+
 gameCard?.addEventListener("click", (event) => {
   const milOption = event.target.closest("[data-mil-option]");
   if (milOption) {
     selectMillionaireOption(Number(milOption.dataset.milOption));
+    return;
+  }
+
+  const dealBox = event.target.closest("[data-deal-box]");
+  if (dealBox) {
+    pickDealBox(Number(dealBox.dataset.dealBox));
+    return;
+  }
+
+  const dealWon = event.target.closest("[data-deal-won]");
+  if (dealWon) {
+    takeDealWonPrize(Number(dealWon.dataset.dealWon));
+    return;
+  }
+
+  const dealOption = event.target.closest("[data-deal-option]");
+  if (dealOption) {
+    answerDealQuestion(Number(dealOption.dataset.dealOption));
     return;
   }
 
@@ -2765,6 +3754,27 @@ gameCard?.addEventListener("click", (event) => {
   else if (action === "letter-next") nextLetter();
   else if (action === "letter-shared") claimSharedLetter();
   else if (action === "menu-millionaire" || action === "mil-retry") showMillionaireIntro();
+  else if (action === "menu-deal" || action === "deal-retry") showDealIntro();
+  else if (action === "menu-tod" || action === "tod-retry") showTodIntro();
+  else if (action === "tod-start") startTodGame();
+  else if (action === "tod-truth") drawTodCard("truth");
+  else if (action === "tod-dare") drawTodCard("dare");
+  else if (action === "tod-random") {
+    const canTruth = todRemaining("truth").length > 0;
+    const canDare = todRemaining("dare").length > 0;
+    if (canTruth && canDare) drawTodCard(Math.random() < 0.5 ? "truth" : "dare");
+    else if (canTruth) drawTodCard("truth");
+    else if (canDare) drawTodCard("dare");
+  }
+  else if (action === "tod-done") completeTodDare();
+  else if (action === "tod-pass") passTodCard();
+  else if (action === "tod-next") nextTodRound();
+  else if (action === "deal-start") startDealGame();
+  else if (action === "deal-yes") acceptDealOffer();
+  else if (action === "deal-no") rejectDealOffer();
+  else if (action === "deal-box") chooseDealBoxPrize();
+  else if (action === "deal-continue") continueDealAfterAnswer();
+  else if (action === "deal-pass") passDealQuestion();
   else if (action === "mil-start") startMillionaire();
   else if (action === "mil-lock") lockMillionaireAnswer();
   else if (action === "mil-change") {
@@ -2784,9 +3794,15 @@ gameCard?.addEventListener("click", (event) => {
 });
 
 gameCard?.addEventListener("submit", (event) => {
-  if (!event.target?.matches?.("[data-letter-form]")) return;
-  event.preventDefault();
-  submitLetterAnswer();
+  if (event.target?.matches?.("[data-letter-form]")) {
+    event.preventDefault();
+    submitLetterAnswer();
+    return;
+  }
+  if (event.target?.matches?.("[data-tod-form]")) {
+    event.preventDefault();
+    submitTodAnswer();
+  }
 });
 
 goLettersBtn?.addEventListener("click", goToLetters);

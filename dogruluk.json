@@ -1,0 +1,124 @@
+{
+  "title": "Doğruluk mu Cesaret mi",
+  "subtitle": "Yusuf & Zehra",
+  "description": "Her turda bir kart seç. Doğruluk dersen içinden geleni yaz. Cesaret dersen küçük bir görevi yap. İki pas hakkın var. Sekiz kartın sonunda oyun biter.",
+  "rounds": 8,
+  "maxPasses": 2,
+  "truths": [
+    {
+      "prompt": "Beni ilk gördüğünde aklından geçen ilk şey neydi?",
+      "note": "O anı hâlâ merak ediyorum. Cevabın ne olursa olsun, o gün yollarımızın kesişmesine şükrediyorum."
+    },
+    {
+      "prompt": "Bana en çok hangi hitapla seslenilmesini seversin?",
+      "note": "Hangisini seçersen seç, benim için en güzeli senin sesinden duymak."
+    },
+    {
+      "prompt": "Birlikte geçirdiğimiz hangi anı tekrar yaşamak istersin?",
+      "note": "O anı seninle yeniden yaşamak isterim. İnşallah daha nicelerini de birlikte biriktiririz."
+    },
+    {
+      "prompt": "Benim hangi huyum seni güldürüyor?",
+      "note": "Seni güldürebildiğim her an, benim için ayrı bir mutluluk."
+    },
+    {
+      "prompt": "29 Ocak'ta ilk ne yapmak istersin?",
+      "note": "O günü ben de sabırsızlıkla bekliyorum. İlk işim yine sana bakmak olacak."
+    },
+    {
+      "prompt": "Beni özlediğinde ilk ne yapıyorsun?",
+      "note": "Ben de seni özleyince önce seni düşünüyorum. Sonra yine seni."
+    },
+    {
+      "prompt": "Sence benim en sevdiğim yanın hangisi?",
+      "note": "Cevabın ne olursa olsun, ben seni bir yanınla değil, bütününle seviyorum."
+    },
+    {
+      "prompt": "Gelecekte aynı evde ilk sabahımız nasıl olsun?",
+      "note": "Benim hayalim sade: uyanınca yüzüne bakıp günaydın demek."
+    },
+    {
+      "prompt": "Benden duymak istediğin bir cümle nedir?",
+      "note": "O cümleyi bir gün yüzüne bakarak söylemek istiyorum."
+    },
+    {
+      "prompt": "Birlikte yaşlanınca nasıl bir çift oluruz?",
+      "note": "Ellerimiz birbirinden ayrılmadan, yine aynı sofrada, yine aynı pencerede."
+    },
+    {
+      "prompt": "Sence biz birbirimize en çok ne zaman benziyoruz?",
+      "note": "Farklılıklarımız olsa da seninle güzel bir bütün olduğumuza inanıyorum."
+    },
+    {
+      "prompt": "Şu an bana söylemek istediğin bir şey var mı?",
+      "note": "Ne yazarsan yaz, onu dikkatle okuyacağım. Çünkü senin her cümlen benim için kıymetli."
+    }
+  ],
+  "dares": [
+    {
+      "prompt": "Gözlerini kapat, üç saniye gülümse ve içinden bana kelebeğim de.",
+      "note": "O gülüşü göremesem de hayal etmesi bile yetiyor."
+    },
+    {
+      "prompt": "29 Ocak'a kaç gün kaldığını bakmadan söyle. Sonra ana sayfadaki sayıya bak.",
+      "note": "Kaç gün kalırsa kalsın, ben o günü seninle karşılamak istiyorum."
+    },
+    {
+      "prompt": "Aynaya bak ve kendine gülümse. Ben o gülüşü çok seviyorum.",
+      "note": "Kendine iyi bak kelebeğim. Senin yüzün gülsün istiyorum."
+    },
+    {
+      "prompt": "Bir mektubu aç ve ilk satırı içinden oku.",
+      "note": "O satırlar senin için yazıldı. Yeniden okuman beni mutlu eder."
+    },
+    {
+      "prompt": "Telefonu bir kenara bırak, on saniye sadece nefes al ve bizi düşün.",
+      "note": "Bazen hiçbir şey yapmadan birbirimizi düşünmek de yeter."
+    },
+    {
+      "prompt": "En sevdiğin hitabımızı üç kez söyle: kelebeğim, sevdiceğim veya birtanem.",
+      "note": "Hangisini söylersen söyle, hepsi senin için."
+    },
+    {
+      "prompt": "İlk yüz yüze buluştuğumuz günü hatırla ve o günkü heyecanını bir kelimeyle söyle.",
+      "note": "3 Temmuz'u ben de unutmadım. O gün kalbim yerinden çıkacak gibiydi."
+    },
+    {
+      "prompt": "Şimdi kısa bir cümle yaz: Bugün seni düşündüm. Göndermek zorunda değilsin, yazman yeter.",
+      "note": "Yazdıysan bil ki ben de bugün seni düşündüm. Hem de birçok kez."
+    },
+    {
+      "prompt": "Omuzlarını gevşet, bir yudum su iç. Bunu bugün kendine bir iyilik olarak yap.",
+      "note": "Nöbetlerin, yorgunluğun, koşturman... Kendine de iyi bakmanı istiyorum."
+    },
+    {
+      "prompt": "Pencereden dışarı bak ve birlikte yürüyeceğimiz bir yolu hayal et.",
+      "note": "İstanbul, İzmir, neresi olursa olsun. Yeter ki yanımda sen ol."
+    },
+    {
+      "prompt": "Bana içinden üç kelime söyle. Kimse duymasa da olur.",
+      "note": "Ben o üç kelimeyi senden duymayı hiç bırakmak istemiyorum."
+    },
+    {
+      "prompt": "Şu an aklına gelen en güzel anımızı bir cümleyle hatırla.",
+      "note": "Senin hatırladığın her an, benim de içimde duruyor."
+    }
+  ],
+  "results": [
+    {
+      "minDares": 6,
+      "title": "Cesur kelebeğim",
+      "message": "Cesaret kartlarından kaçmadın. Bu turda en çok senin cesaretin konuştu."
+    },
+    {
+      "minTruths": 6,
+      "title": "İçinden geldiği gibi",
+      "message": "Doğruluk kartlarını seçtin ve içinden geleni yazdın. Seni dinlemek benim için ayrı bir hediye."
+    },
+    {
+      "minDares": 0,
+      "title": "İkisi de senden",
+      "message": "Hem doğruyu söyledin hem cesaret ettin. Bu oyun da bizim gibi oldu: biraz kalp, biraz gülüş."
+    }
+  ]
+}

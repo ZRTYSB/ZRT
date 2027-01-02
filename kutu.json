@@ -1,0 +1,31 @@
+{
+  "title": "Var mısın Yok musun",
+  "subtitle": "Yusuf & Zehra",
+  "description": "Önce kendi kutunu seç. Her kutunun bir sorusu ve bir ödülü var. Doğru bilirsen ödülü alabilir veya devam edebilirsin. Bilemezsen veya pas dersen kaybettiğin ödül gösterilir, oyun sürer. En sonda ya kendi kutuna gidersin ya da kazandığın ödülü alırsın.",
+  "results": {
+    "deal": {
+      "title": "Ödülü aldın",
+      "message": "Soruyu bildin ve kazandığın ödülü seçtin. Kutunda ne olduğunu da şimdi gördün."
+    },
+    "boxHigh": {
+      "title": "Kutuna güvendin",
+      "message": "Kendi kutunu açtın. Karar senindi."
+    },
+    "boxLow": {
+      "title": "Kutu açıldı",
+      "message": "Kendi kutun açıldı. Ödül küçük olsa da karar senindi."
+    },
+    "top": {
+      "title": "Bir ömür seninle",
+      "message": "En büyük ödül kutundan çıktı. Asıl kazanan yine de benim, Zehram."
+    },
+    "fallback": {
+      "title": "Kutu seninle kaldı",
+      "message": "Diğer kutular bitti. Kazanılmış bir ödül olmadığı için kendi kutun açıldı."
+    },
+    "finalPrize": {
+      "title": "Kazandığın ödülü aldın",
+      "message": "Sonunda kazandığın ödülü seçtin. Kutunda ne olduğunu da şimdi gördün."
+    }
+  }
+}
