@@ -361,12 +361,6 @@ body.is-landing .stage {
   display: none;
 }
 
-#goGameBtn,
-#lettersGameBtn,
-#game {
-  display: none !important;
-}
-
 .game {
   position: fixed;
   inset: 0;

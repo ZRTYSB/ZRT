@@ -1690,10 +1690,9 @@ function showGameMenu() {
   gameCard.innerHTML = `
     <p class="landing-eyebrow">Oyunlar</p>
     <h2 class="game-title">Hangisini oynayalım?</h2>
-    <p class="game-text">Yirmi Durak, Var mısın Yok musun, Doğruluk mu Cesaret mi, A'dan Z'ye ve mektup soruları.</p>
+    <p class="game-text">Yirmi Durak, Var mısın Yok musun, A'dan Z'ye ve mektup soruları.</p>
     <button class="landing-btn" type="button" data-game-action="menu-millionaire">Yirmi Durak</button>
     <button class="landing-btn" type="button" data-game-action="menu-deal">Var mısın Yok musun</button>
-    <button class="landing-btn" type="button" data-game-action="menu-tod">Doğruluk mu Cesaret mi</button>
     <button class="landing-btn landing-btn-alt" type="button" data-game-action="menu-letters">A'dan Z'ye</button>
     <button class="landing-btn landing-btn-alt" type="button" data-game-action="menu-quiz">Bizi ne kadar tanıyorsun?</button>
   `;

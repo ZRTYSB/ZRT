@@ -1,122 +1,127 @@
 {
   "prizes": [
-    { "name": "Bir tebessüm", "value": 1 },
-    { "name": "Bir günaydın", "value": 2 },
-    { "name": "Uzun bir konuşma", "value": 3 },
-    { "name": "Birlikte bir kahve", "value": 4 },
-    { "name": "Baş başa bir yemek", "value": 5 },
-    { "name": "Sıkı bir sarılma", "value": 6 },
+    { "name": "Sıkı bir sarılma", "value": 1 },
+    { "name": "Bir el ele yürüyüş", "value": 2 },
+    { "name": "Birlikte bir kahve içmek", "value": 3 },
+    { "name": "Birlikte bir tatlı yemek", "value": 4 },
+    { "name": "Baş başa bir yemek yemek", "value": 5 },
+    { "name": "Fıtı Fıtı Fıtı", "value": 6 },
     { "name": "El ele bir yürüyüş", "value": 7 },
     { "name": "Sürpriz mesaj", "value": 8 },
-    { "name": "Yeni bir mektup", "value": 9 },
-    { "name": "Piknik yapmak", "value": 10 },
-    { "name": "Küçük bir kudurukluk", "value": 11 },
-    { "name": "Büyük bir kudurukluk", "value": 12 },
-    { "name": "Rusya tatili", "value": 13 },
-    { "name": "Edinburg tatili", "value": 14 },
-    { "name": "Zanzibar tatili", "value": 15 },
-    { "name": "Bir ömür seninle", "value": 16 }
+    { "name": "Küçük bir kudurukluk", "value": 9 },
+    { "name": "Yeni oyun", "value": 10 },
+    { "name": "Büyük bir kudurukluk", "value": 11 },
+    { "name": "Büyük bir hediye", "value": 12 },
+    { "name": "Emanetleri bir süre geri almak", "value": 13 },
+    { "name": "Minik bir hediye", "value": 14 },
+    { "name": "Bir tane istek", "value": 15 },
+    { "name": "Sinemaya gitmek", "value": 16 }
   ],
   "questions": [
-    {
+    
+    { 
       "question": "Yusuf ile Zehra'nın birbirlerine hitap ederken kullandıkları özel kelimelerden biri hangisidir?",
-      "options": ["Papatyam", "Kelebeğim", "Minik kuşum", "Yıldızım"],
-      "answer": "Kelebeğim"
+      "options": ["Papatyam", "Bebeğim", "Minik kuşum", "Yıldızım"],
+      "answer": "Bebeğim"
     },
     {
-      "question": "Yusuf ile Zehra'nın kavuşmak için yolculuk yaptığı iki şehir hangisidir?",
-      "options": ["İstanbul ve Ankara", "İzmir ve Antalya", "Bursa ve İstanbul", "İstanbul ve İzmir"],
-      "answer": "İstanbul ve İzmir"
+      "question": "Yusuf'un evi hangi ilçede bulunmaktadır?",
+      "options": ["Maltepe", "Ümraniye", "Beylikdüzü", "Üsküdar"],
+      "answer": "Beylikdüzü"
     },
     {
-      "question": "Yusuf, Zehra'ya olan duygularını anlatmak için düzenli olarak ne hazırlıyor?",
-      "options": ["Mektuplar", "Resimler", "Şarkı besteleri", "Şiir kitapları"],
-      "answer": "Mektuplar"
+      "question": "Yusuf'un yaşadığı sitenin adı hangisidir?",
+      "options": ["Zirve Park", "Corner Park", "Paradise Park", "Yaşam vadisi Park"],
+      "answer": "Zirve Park"
     },
     {
-      "question": "Yusuf'un Zehra'ya aldığı ve birlikte anı biriktirmelerini sağlayan hediye hangisidir?",
-      "options": ["Kol saati", "Müzik kutusu", "Instax fotoğraf makinesi", "Dijital çerçeve"],
-      "answer": "Instax fotoğraf makinesi"
+      "question": "Yusuf'a giderken Zehra metrobüste hangi durakta inmeli'?",
+      "options": ["Saadetdere", "Beylikdüzü", "Haramidere", "Hadımköy"],
+      "answer": "Haramidere"
     },
     {
-      "question": "Yusuf'un Zehra'yla ilgili en büyük gelecek hayallerinden biri hangisidir?",
+      "question": "Yusuf'un Zehra'yla ilk gittiği AVM?",
       "options": [
-        "Dünyanın bütün ülkelerini gezmek",
-        "Aynı evde uyanıp yüzüne bakarak günaydın demek",
-        "Her hafta farklı bir şehirde buluşmak",
-        "Birlikte bir iş kurmak"
+        "Emaar Square",
+        "Ömür Plaza",
+        "Torium AVM",
+        "Marmara Park"
       ],
-      "answer": "Aynı evde uyanıp yüzüne bakarak günaydın demek"
+      "answer": "Marmara Park"
     },
     {
-      "question": "Yusuf ile Zehra'nın ilişkisinin başlangıç tarihi hangisidir?",
-      "options": ["25 Temmuz 2026", "15 Haziran 2026", "7 Haziran 2026", "7 Temmuz 2026"],
-      "answer": "7 Haziran 2026"
+      "question": "Yusuf nerelidir?",
+      "options": ["Siirt Merkez", "Siirt Tillo", "Siirt Kurtalan", "Siirt Dereyamaç"],
+      "answer": "Siirt Merkez"
     },
     {
-      "question": "Yusuf'un Zehra yanındayken bile hissettiğini söylediği duygu hangisidir?",
-      "options": ["Özlem", "Endişe", "Şaşkınlık", "Mahcubiyet"],
-      "answer": "Özlem"
+      "question": "Yusuf'un Zehra'ya ilk okuttuğu sure hangisidir?",
+      "options": ["Fatiha", "Kadir", "Nas", "Felak"],
+      "answer": "Fatiha"
     },
     {
-      "question": "Yusuf'un Zehra'nın sevdiğini bildiği tatlı hangisidir?",
-      "options": ["Fıstıklı kadayıf", "Sütlaç", "Profiterol", "Soğuk baklava"],
-      "answer": "Soğuk baklava"
+      "question": "Yusuf'un en sevdiği yemek hangisidir?",
+      "options": ["Kebap", "içli köfte", "Pizza", "Mantı"],
+      "answer": "içli köfte"
     },
     {
-      "question": "Zehra, Yusuf ikinci kez İzmir'e gelmeden önce ona hangi cümleyi söylemişti?",
+      "question": "Hangisi Yusuf'un dayılarından biri değildir?",
       "options": [
-        "Bu sefer seni ben karşılayacağım",
-        "Seni görünce tanımam belki",
-        "Bakalım beni hatırlayacak mısın",
-        "İlk geldiğindeki kadar heyecanlı mısın"
+        "İsa",
+        "Hüseyin",
+        "Hamit",
+        "Musa"
       ],
-      "answer": "Seni görünce tanımam belki"
+      "answer": "Musa"
     },
     {
-      "question": "Yusuf'un Zehra'ya yazdığı ilk mektubun tarihi hangisidir?",
-      "options": ["7 Haziran 2026", "15 Temmuz 2026", "25 Temmuz 2026", "5 Ağustos 2026"],
-      "answer": "25 Temmuz 2026"
+      "question": "Yusuf'un İzmir de kaldığı otelin adı nedir?",
+      "options": ["Hakcan Otel", "Luis Otel", "Gaziemir Otel", "Mira Otel"],
+      "answer": "Luis Otel"
     },
     {
-      "question": "Yusuf, Zehra'nın ailesiyle tanışmadan önce heyecanını nasıl yönetmeye çalışmıştı?",
+      "question": "Zehra Ayşe ve Nisa ile ne zaman tanıştı?",
       "options": [
-        "Söyleyeceği cümleleri kafasında prova ederek",
-        "Ailesi hakkında sorular hazırlayarak",
-        "Tanışma anını yazıya dökerek",
-        "Zehra'dan konuşmayı yönetmesini isteyerek"
+        "23 Temmuz 2026",
+        "25 Temmuz 2026",
+        "27 Temmuz 2026",
+        "29 Temmuz 2026"
       ],
-      "answer": "Söyleyeceği cümleleri kafasında prova ederek"
+      "answer": "29 Temmuz 2026"
     },
     {
-      "question": "Yusuf üniversitede hangi bölümü okumuştur?",
+      "question": "Yusuf ile Zehra'nın ilk beraber yemek yediği yer hangisidir?",
       "options": [
-        "Yazılım Mühendisliği",
-        "Bilgisayar Mühendisliği",
-        "Elektrik Elektronik Mühendisliği",
-        "Yönetim Bilişim Sistemleri"
+        "Mersinli Canciğer Menderes",
+        "Aslı ile Kerem",
+        "Sevgi Parkı Cafe",
+        "Gloria Jeans"
       ],
-      "answer": "Bilgisayar Mühendisliği"
+      "answer": "Aslı ile Kerem"
     },
     {
-      "question": "Yusuf'un kullandığı arabanın modeli hangisidir?",
-      "options": ["Audi Q2", "Audi A3", "Audi Q5", "Audi Q3"],
-      "answer": "Audi Q3"
+      "question": "Yusuf'a Zehra'nın babasının söylediği ve Yusufun en hoşuna giden cümle hangisidir?",
+      "options": [
+        "Benim oğlum mücahitlerden", 
+        "Bizi aldatan bizden değildir", 
+        "Erbakan bile hak yoldan çıkarsa ondan vazgeçeriz", 
+        "Cihad şuan asıl filistinde"],
+      "answer": "Bizi aldatan bizden değildir"
     },
     {
-      "question": "Yusuf üniversite eğitimine hangi yıl başlamıştır?",
-      "options": ["2012", "2014", "2013", "2015"],
-      "answer": "2013"
+      "question": "Yusuf'un telefonunun modeli hangisidir?",
+      "options": ["iPhone 13 Pro Max", "iPhone 14 Pro Max", "iPhone 15 Pro Max", "iPhone 16 Pro Max"],
+      "answer": "iPhone 15 Pro Max"
     },
     {
-      "question": "Yusuf, şu an hangi şirkette çalışıyor?",
-      "options": ["Insider", "Related Digital", "Dengage", "Segmentify"],
-      "answer": "Dengage"
+      "question": "Yusuf Zehranın iş arkadaşlarından hangisini gevşek buluyor?",
+      "options": ["Mert", "Tila", "Bahoz", "Gamze"],
+      "answer": "Mert"
     },
     {
-      "question": "Yusuf ile Zehra ilk ne zaman yüz yüze buluştu?",
-      "options": ["3 Temmuz 2026", "4 Temmuz 2026", "5 Temmuz 2026", "6 Temmuz 2026"],
-      "answer": "3 Temmuz 2026"
+      "question": "Yusuf'un Zehrasına hissettiği duygu hangisidir?",
+      "options": ["Aşk", "Sevgi", "Sevda", "Özlem"],
+      "answer": "Sevda"
     }
   ]
 }
